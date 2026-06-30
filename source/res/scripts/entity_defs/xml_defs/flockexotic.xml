@@ -1,0 +1,59 @@
+<!-- Auto-generated from binary .def: flockexotic -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  UINT8  </Arg>
+      <Arg>  ALL_CLIENTS  </Arg>
+    </EN¡b>
+    <ClientMethods>
+      <Arg>  STRING  </Arg>
+      <Arg>  ALL_CLIENTS  </Arg>
+    </ClientMethods>
+    <Default>
+      <Arg>  STRING  </Arg>
+      <Arg>  ALL_CLIENTS  </Arg>
+    </Default>
+    <Editable>
+    </Editable>
+    <Volatile>
+    </Volatile>
+    <animSpeedMax>
+    </animSpeedMax>
+    <animSpeedMin>
+    </animSpeedMin>
+    <flightAngleMax>
+    </flightAngleMax>
+    <flightAngleMin>
+    </flightAngleMin>
+    <flightHeight>
+    </flightHeight>
+    <flightOffsetFromOrigin>
+    </flightOffsetFromOrigin>
+    <flightRadius>
+    </flightRadius>
+    <lifeTime>
+    </lifeTime>
+    <modelCount>
+    </modelCount>
+    <modelName>
+    </modelName>
+    <modelName2>
+    </modelName2>
+    <position>
+    </position>
+    <respawnTime>
+    </respawnTime>
+    <spawnHeight>
+    </spawnHeight>
+    <spawnRadius>
+    </spawnRadius>
+    <speed>
+    </speed>
+    <triggerRadius>
+    </triggerRadius>
+    <yaw>
+    </yaw>
+  </BaseMethods>
+
+</root>

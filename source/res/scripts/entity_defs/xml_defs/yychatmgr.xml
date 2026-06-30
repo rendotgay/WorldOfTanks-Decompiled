@@ -1,0 +1,12 @@
+<!-- Auto-generated from binary .def: yychatmgr -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  MAILBOX  </Arg>
+    </EN¡b>
+    <onVoiceChatCreated>
+    </onVoiceChatCreated>
+  </BaseMethods>
+
+</root>

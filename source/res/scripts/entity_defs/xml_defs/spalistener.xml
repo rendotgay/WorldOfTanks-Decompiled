@@ -1,0 +1,23 @@
+<!-- Auto-generated from binary .def: spalistener -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <Implements>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </Implements>
+    <Interface>
+    </Interface>
+    <Persistent>
+    </Persistent>
+    <consumer_tag>
+    </consumer_tag>
+    <consumer_tag2>
+    </consumer_tag2>
+  </BaseMethods>
+
+</root>

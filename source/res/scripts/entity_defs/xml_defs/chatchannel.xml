@@ -1,0 +1,118 @@
+<!-- Auto-generated from binary .def: chatchannel -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <DatabaseLength>
+      <Arg>  DB_ID  </Arg>
+      <Arg>    </Arg>
+    </DatabaseLength>
+    <Default>
+      <Arg>  STRING  </Arg>
+      <Arg>  d  </Arg>
+    </Default>
+    <Implements>
+      <Arg>  STRING  </Arg>
+      <Arg>     </Arg>
+    </Implements>
+    <Interface>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </Interface>
+    <Persistent>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </Persistent>
+    <adata>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </adata>
+    <broadcast>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </broadcast>
+    <channelName>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  {}  </Arg>
+    </channelName>
+    <default>
+      <Arg>  PPYTHON  </Arg>
+    </default>
+    <destroyChannel>
+      <Arg>  PPYTHON  </Arg>
+    </destroyChannel>
+    <enter>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </enter>
+    <execCommand>
+      <Arg>  STRING  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </execCommand>
+    <flags>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </flags>
+    <greeting>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </greeting>
+    <isReadOnly>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </isReadOnly>
+    <isSecured>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </isSecured>
+    <keepAliveAck>
+      <Arg>  PDB_IDã  </Arg>
+    </keepAliveAck>
+    <lastActivity>
+      <Arg>  PDB_IDã  </Arg>
+    </lastActivity>
+    <leave>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  	  </Arg>
+    </leave>
+    <maxMembers>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>   ÔüINT64 ÔüINT64INT16STRINGSTRING  </Arg>
+    </maxMembers>
+    <notifyFlags>
+    </notifyFlags>
+    <onEntityCreatedFromDB>
+    </onEntityCreatedFromDB>
+    <onVoiceChannelCreated>
+    </onVoiceChannelCreated>
+    <owner>
+    </owner>
+    <ownerName>
+    </ownerName>
+    <password>
+    </password>
+    <pdata>
+    </pdata>
+    <requestMembers>
+    </requestMembers>
+    <requestMessageHistory>
+    </requestMessageHistory>
+    <roster>
+    </roster>
+  </BaseMethods>
+
+</root>

@@ -1,0 +1,486 @@
+<!-- Auto-generated from binary .def: avatar -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  PUINT16  </Arg>
+    </EN¡b>
+    <CellMethods>
+      <Arg>  STRING  </Arg>
+      <Arg>  BASE_AND_CLIENT  </Arg>
+    </CellMethods>
+    <ClientMethods>
+      <Arg>  PMAILBOX  </Arg>
+    </ClientMethods>
+    <Exposed>
+      <Arg>  PMAILBOX  </Arg>
+    </Exposed>
+    <Implements>
+      <Arg>  PMAILBOX  </Arg>
+    </Implements>
+    <Interface>
+      <Arg>  UINT64  </Arg>
+      <Arg>  BASE_AND_CLIENT  </Arg>
+    </Interface>
+    <TempProperties>
+      <Arg>  INT32  </Arg>
+      <Arg>  BASE_AND_CLIENT  </Arg>
+    </TempProperties>
+    <Volatile>
+      <Arg>  UINT8  </Arg>
+      <Arg>  BASE_AND_CLIENT  </Arg>
+    </Volatile>
+    <_Avatar__p>
+      <Arg>  UINT8  </Arg>
+      <Arg>  BASE_AND_CLIENT  </Arg>
+    </_Avatar__p>
+    <account>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  BASE_AND_CLIENT  </Arg>
+    </account>
+    <addBotToArena>
+      <Arg>  UINT8  </Arg>
+      <Arg>  BASE_AND_CLIENT  </Arg>
+    </addBotToArena>
+    <arena>
+      <Arg>  INT16  </Arg>
+      <Arg>  BASE_AND_CLIENT  </Arg>
+    </arena>
+    <arenaBase>
+      <Arg>  STRING  </Arg>
+      <Arg>  BASE_AND_CLIENT  </Arg>
+    </arenaBase>
+    <arenaBonusType>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </arenaBonusType>
+    <arenaExtraData>
+      <Arg>  UINT8  </Arg>
+      <Arg>  OWN_CLIENT  </Arg>
+    </arenaExtraData>
+    <arenaGuiType>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  OWN_CLIENT  </Arg>
+    </arenaGuiType>
+    <arenaTypeID>
+      <Arg>  INT32  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </arenaTypeID>
+    <arenaUniqueID>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </arenaUniqueID>
+    <autoAim>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </autoAim>
+    <banForTKill>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </banForTKill>
+    <banUnbanUser>
+      <Arg>  STRING  </Arg>
+      <Arg>  ãUINT32  </Arg>
+    </banUnbanUser>
+    <bindToVehicle>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </bindToVehicle>
+    <clientCtx>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </clientCtx>
+    <confirmBattleResultsReceiving>
+      <Arg>  POBJECT_IDUINT8ã  </Arg>
+    </confirmBattleResultsReceiving>
+    <cp>
+      <Arg>  UINT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </cp>
+    <createCellNearHere>
+      <Arg>  PINT16ã  </Arg>
+    </createCellNearHere>
+    <denunciationsLeft>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </denunciationsLeft>
+    <doCmdInt2Str>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>    </Arg>
+    </doCmdInt2Str>
+    <doCmdInt3>
+      <Arg>  PUINT8ã  </Arg>
+    </doCmdInt3>
+    <doCmdInt4>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </doCmdInt4>
+    <doCmdIntArr>
+      <Arg>  UINT8  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  	  </Arg>
+    </doCmdIntArr>
+    <doCmdIntArrStrArr>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </doCmdIntArrStrArr>
+    <doCmdStr>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </doCmdStr>
+    <explodeProjectile>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </explodeProjectile>
+    <freezeVisibilityState>
+      <Arg>  PFLOAT32ã  </Arg>
+    </freezeVisibilityState>
+    <fullyDiscloseVehicles>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  EXTRA_IDOBJECT_ID  </Arg>
+    </fullyDiscloseVehicles>
+    <isGunLocked>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </isGunLocked>
+    <isOwnVehicleContactingWorld>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  EXTRA_ID  </Arg>
+    </isOwnVehicleContactingWorld>
+    <leaveArena>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  EXTRA_ID  </Arg>
+    </leaveArena>
+    <lockGunOnClient>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>    </Arg>
+    </lockGunOnClient>
+    <logStreamCorruption>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </logStreamCorruption>
+    <makeDenunciation>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  SHOT_IDUINT8VECTOR3VECTOR3FLOAT32  </Arg>
+    </makeDenunciation>
+    <monitorVehicleDamagedDevices>
+      <Arg>  SHOT_IDVECTOR3  </Arg>
+    </monitorVehicleDamagedDevices>
+    <moveTo>
+      <Arg>  SHOT_IDUINT8UINT8VECTOR3VECTOR3  </Arg>
+    </moveTo>
+    <name>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </name>
+    <onAutoAimVehicleLost>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </onAutoAimVehicleLost>
+    <onChatTokenReceived>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </onChatTokenReceived>
+    <onCmdResponse>
+      <Arg>  UINT8  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </onCmdResponse>
+    <onIGRTypeChanged>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </onIGRTypeChanged>
+    <onKickedFromArena>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </onKickedFromArena>
+    <onKickedFromServer>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>    </Arg>
+    </onKickedFromServer>
+    <onOwnVehicleStatusChanged>
+      <Arg>  OWN_CLIENTOBJECT_ID  </Arg>
+    </onOwnVehicleStatusChanged>
+    <onRemovedFromArena>
+      <Arg>  OWN_CLIENTVECTOR3  </Arg>
+    </onRemovedFromArena>
+    <onRoundFinished>
+      <Arg>  OWN_CLIENTOBJECT_ID  </Arg>
+    </onRoundFinished>
+    <onRoundStarted>
+      <Arg>  OWN_CLIENTOBJECT_ID  </Arg>
+    </onRoundStarted>
+    <onScoutEvent>
+      <Arg>  POBJECT_IDUINT8ã  </Arg>
+    </onScoutEvent>
+    <playerVehicle>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </playerVehicle>
+    <playerVehicleID>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </playerVehicleID>
+    <playerVehicleTypeCompDescr>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </playerVehicleTypeCompDescr>
+    <position>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </position>
+    <receiveAccountStats>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </receiveAccountStats>
+    <receiveFakeShot>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </receiveFakeShot>
+    <receiveHorn>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </receiveHorn>
+    <receivePositionsFromArena>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </receivePositionsFromArena>
+    <receiveVehicleDamagedDevices>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </receiveVehicleDamagedDevices>
+    <receiveVehiclePositionFromArena>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </receiveVehiclePositionFromArena>
+    <receiveVisibilityInfo>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  EXTRA_ID  </Arg>
+    </receiveVisibilityInfo>
+    <requestChatToken>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  EXTRA_ID  </Arg>
+    </requestChatToken>
+    <sendAccountStats>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  	  </Arg>
+    </sendAccountStats>
+    <setClientCtx>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  SHOT_IDãUINT8VECTOR3VECTOR3VECTOR3FLOAT32  </Arg>
+    </setClientCtx>
+    <setClientReady>
+      <Arg>  SHOT_IDVECTOR3  </Arg>
+    </setClientReady>
+    <setDevelopmentFeature>
+      <Arg>  SHOT_IDUINT8UINT8VECTOR3VECTOR3  </Arg>
+    </setDevelopmentFeature>
+    <showDevelopmentInfo>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>  0  </Arg>
+    </showDevelopmentInfo>
+    <showOtherVehicleDamagedDevices>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </showOtherVehicleDamagedDevices>
+    <showOwnVehicleHitDirection>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </showOwnVehicleHitDirection>
+    <showShotResults>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </showShotResults>
+    <showTracer>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </showTracer>
+    <showVehicleDamageInfo>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>    </Arg>
+    </showVehicleDamageInfo>
+    <state>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </state>
+    <stopTracer>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>    </Arg>
+    </stopTracer>
+    <team>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT64  </Arg>
+      <Arg>    </Arg>
+    </team>
+    <update>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </update>
+    <updateArena>
+      <Arg>  PDB_IDINT32 Ôü  </Arg>
+    </updateArena>
+    <updateGunMarker>
+      <Arg>  PDB_IDUINT8UINT32STRING Ôü  </Arg>
+    </updateGunMarker>
+    <updateOwnVehiclePosition>
+      <Arg>  UINT16  </Arg>
+      <Arg>    </Arg>
+    </updateOwnVehiclePosition>
+    <updatePositions>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </updatePositions>
+    <updateTargetingInfo>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </updateTargetingInfo>
+    <updateVehicleAmmo>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </updateVehicleAmmo>
+    <updateVehicleGunReloadTime>
+      <Arg>  UINT8  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </updateVehicleGunReloadTime>
+    <updateVehicleHealth>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </updateVehicleHealth>
+    <updateVehicleMiscStatus>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  DISCLOSE_EVENT  </Arg>
+    </updateVehicleMiscStatus>
+    <updateVehicleOptionalDeviceStatus>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </updateVehicleOptionalDeviceStatus>
+    <updateVehicleSetting>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </updateVehicleSetting>
+    <vehicle_changeSetting>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </vehicle_changeSetting>
+    <vehicle_moveWith>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </vehicle_moveWith>
+    <vehicle_replenishAmmo>
+      <Arg>  PINT16ã  </Arg>
+    </vehicle_replenishAmmo>
+    <vehicle_shoot>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </vehicle_shoot>
+    <vehicle_stopTrackingWithGun>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>    </Arg>
+    </vehicle_stopTrackingWithGun>
+    <vehicle_teleport>
+      <Arg>  PUINT8ã  </Arg>
+    </vehicle_teleport>
+    <vehicle_trackPointWithGun>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </vehicle_trackPointWithGun>
+    <vehicle_useHorn>
+      <Arg>  UINT8  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  	  </Arg>
+    </vehicle_useHorn>
+    <weatherPresetID>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </weatherPresetID>
+  </BaseMethods>
+
+</root>

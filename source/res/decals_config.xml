@@ -1,0 +1,68 @@
+<?xml version="1.0" ?>
+<root>
+    <render/>
+    <scene>
+        <atlas1>
+            <width>4096</width>
+            <height>4096</height>
+            <format>DXT3</format>
+        </atlas1>
+        <atlas2>
+            <width>4096</width>
+            <height>4096</height>
+            <format>DXT3</format>
+        </atlas2>
+        <atlas3>
+            <width>2048</width>
+            <height>2048</height>
+            <format>L8</format>
+        </atlas3>
+        <quality>
+            <option>
+                MAX
+                <mip>0</mip>
+                <matTypeDownsample>0 0</matTypeDownsample>
+            </option>
+            <option>
+                HIGH
+                <mip>1</mip>
+                <matTypeDownsample>1 0</matTypeDownsample>
+            </option>
+            <option>
+                MEDIUM
+                <mip>1</mip>
+                <matTypeDownsample>1 1</matTypeDownsample>
+            </option>
+            <option>
+                LOW
+                <mip>2</mip>
+                <matTypeDownsample>2 1</matTypeDownsample>
+            </option>
+            <option>
+                OFF
+                <mip>-1</mip>
+            </option>
+        </quality>
+    </scene>
+    <dynamic>
+        <atlas1>
+            <width>2048</width>
+            <height>2048</height>
+            <format>DXT3</format>
+        </atlas1>
+        <atlas2>
+            <width>2048</width>
+            <height>2048</height>
+            <format>DXT3</format>
+        </atlas2>
+    </dynamic>
+    <trace>
+        <enableOptimisation>1</enableOptimisation>
+        <lifetimeMultiplier>4.0f</lifetimeMultiplier>
+        <fade>50 100</fade>
+        <maxTraceLength>250</maxTraceLength>
+        <maxTraceAdditionTimeout>0.5</maxTraceAdditionTimeout>
+        <maxTraceAdditionAngle>3.0</maxTraceAdditionAngle>
+        <maxTraceOffset>0.05</maxTraceOffset>
+    </trace>
+</root>

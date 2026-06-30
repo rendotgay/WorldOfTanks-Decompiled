@@ -1,0 +1,37 @@
+<?xml version="1.0" ?>
+<root>
+    <name>#arenas:59_asia_great_wall/name</name>
+    <description>#arenas:59_asia_great_wall/description</description>
+    <geometry>spaces/59_asia_great_wall</geometry>
+    <roundLength>900</roundLength>
+    <boundingBox>
+        <bottomLeft>-500.0 -500.0</bottomLeft>
+        <upperRight>500.0 500.0</upperRight>
+    </boundingBox>
+    <minimap>spaces/59_asia_great_wall/mmap.dds</minimap>
+    <vehicleCamouflageKind>summer</vehicleCamouflageKind>
+    <umbraEnabled>1</umbraEnabled>
+    <loadingMusic>/music/intro/rus_village</loadingMusic>
+    <gameplayTypes>
+        <ctf>
+            <teamBasePositions>
+                <team1>
+                    <position1>-339.27935791015625 387.9124755859375</position1>
+                </team1>
+                <team2>
+                    <position1>396.8773498535156 -377.3987731933594</position1>
+                </team2>
+            </teamBasePositions>
+        </ctf>
+        <nations>
+            <teamBasePositions>
+                <team1>
+                    <position1>-339.27935791015625 387.9124755859375</position1>
+                </team1>
+                <team2>
+                    <position1>396.8773498535156 -377.3987731933594</position1>
+                </team2>
+            </teamBasePositions>
+        </nations>
+    </gameplayTypes>
+</root>

@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<root>
+    <Properties/>
+    <BaseMethods>
+        <addUserSystemMessage>
+            <Arg>DB_ID</Arg>
+            <Arg>BOOL</Arg>
+            <Arg>UINT8</Arg>
+            <Arg>PYTHON</Arg>
+        </addUserSystemMessage>
+    </BaseMethods>
+</root>

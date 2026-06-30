@@ -1,0 +1,32 @@
+<!-- Auto-generated from binary .def: gamestatscollector -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <exportToWeb>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </exportToWeb>
+    <incStatsCounters>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </incStatsCounters>
+    <updateBaseappStats>
+      <Arg>  PYTHON  </Arg>
+    </updateBaseappStats>
+    <updateInvoiceManagerStats>
+    </updateInvoiceManagerStats>
+    <updatePeripheryStats>
+    </updatePeripheryStats>
+  </BaseMethods>
+
+</root>

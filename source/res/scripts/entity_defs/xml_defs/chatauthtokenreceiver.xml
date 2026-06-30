@@ -1,0 +1,12 @@
+<!-- Auto-generated from binary .def: chatauthtokenreceiver -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  PSTRING  </Arg>
+    </EN¡b>
+    <consumer_tag>
+    </consumer_tag>
+  </BaseMethods>
+
+</root>

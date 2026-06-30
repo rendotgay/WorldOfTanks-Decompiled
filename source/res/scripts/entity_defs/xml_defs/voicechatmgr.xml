@@ -1,0 +1,34 @@
+<!-- Auto-generated from binary .def: voicechatmgr -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <DatabaseLength>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </DatabaseLength>
+    <Identifier>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </Identifier>
+    <Persistent>
+      <Arg>  MAILBOX  </Arg>
+    </Persistent>
+    <increaseUniqueLoginCounter>
+    </increaseUniqueLoginCounter>
+    <name>
+    </name>
+    <onVoiceChatCreated>
+    </onVoiceChatCreated>
+    <pdata>
+    </pdata>
+    <registerAccount>
+    </registerAccount>
+  </BaseMethods>
+
+</root>

@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<root>
+    <name>#arenas:03_campania/name</name>
+    <description>#arenas:03_campania/description</description>
+    <geometry>spaces/03_campania</geometry>
+    <boundingBox>
+        <bottomLeft>-300.0 -300.0</bottomLeft>
+        <upperRight>300.0 300.0</upperRight>
+    </boundingBox>
+    <roundLength>900</roundLength>
+    <minimap>spaces/03_campania/mmap.dds</minimap>
+    <vehicleCamouflageKind>summer</vehicleCamouflageKind>
+    <maxPlayersInTeam>15</maxPlayersInTeam>
+    <loadingMusic>/music/intro/rus_village</loadingMusic>
+    <water>
+        <texScale>0</texScale>
+        <freqX>0</freqX>
+        <freqZ>0</freqZ>
+    </water>
+    <gameplayTypes>
+        <ctf>
+            <teamBasePositions>
+                <team1>
+                    <position1>8.66370964050293 -210.2281494140625</position1>
+                </team1>
+                <team2>
+                    <position1>-0.17396500706672668 209.4176483154297</position1>
+                </team2>
+            </teamBasePositions>
+        </ctf>
+        <nations>
+            <teamBasePositions>
+                <team1>
+                    <position1>8.66370964050293 -210.2281494140625</position1>
+                </team1>
+                <team2>
+                    <position1>-0.17396500706672668 209.4176483154297</position1>
+                </team2>
+            </teamBasePositions>
+        </nations>
+    </gameplayTypes>
+</root>

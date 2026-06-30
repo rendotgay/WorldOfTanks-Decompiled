@@ -1,0 +1,35 @@
+<!-- Auto-generated from binary .def: webprebattlemgr -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <Persistent>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </Persistent>
+    <consumer_tag>
+      <Arg>  INT32  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </consumer_tag>
+    <notifyWeb>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>    </Arg>
+    </notifyWeb>
+    <removePeripheryInvites>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>    </Arg>
+    </removePeripheryInvites>
+    <removePrebattleInvites>
+      <Arg>  INT64  </Arg>
+      <Arg>  PYTHON  </Arg>
+    </removePrebattleInvites>
+  </BaseMethods>
+
+</root>

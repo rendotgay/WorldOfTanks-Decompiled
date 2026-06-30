@@ -1,0 +1,43 @@
+<?xml version="1.0" ?>
+<root>
+    <name>#arenas:19_monastery/name</name>
+    <description>#arenas:19_monastery/description</description>
+    <geometry>spaces/19_monastery</geometry>
+    <roundLength>900</roundLength>
+    <boundingBox>
+        <bottomLeft>-500.0 -500.0</bottomLeft>
+        <upperRight>500.0 500.0</upperRight>
+    </boundingBox>
+    <minimap>spaces/19_monastery/mmap.dds</minimap>
+    <vehicleCamouflageKind>summer</vehicleCamouflageKind>
+    <umbraEnabled>1</umbraEnabled>
+    <batchingEnabled>0</batchingEnabled>
+    <loadingMusic>/music/intro/euro_village</loadingMusic>
+    <water>
+        <texScale>0</texScale>
+        <freqX>0</freqX>
+        <freqZ>0</freqZ>
+    </water>
+    <gameplayTypes>
+        <ctf>
+            <teamBasePositions>
+                <team1>
+                    <position1>20.061765670776367 -387.9068603515625</position1>
+                </team1>
+                <team2>
+                    <position1>-0.3933030068874359 397.3758239746094</position1>
+                </team2>
+            </teamBasePositions>
+        </ctf>
+        <nations>
+            <teamBasePositions>
+                <team1>
+                    <position1>20.061765670776367 -387.9068603515625</position1>
+                </team1>
+                <team2>
+                    <position1>-0.3933030068874359 397.3758239746094</position1>
+                </team2>
+            </teamBasePositions>
+        </nations>
+    </gameplayTypes>
+</root>

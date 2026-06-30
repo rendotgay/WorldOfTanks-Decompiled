@@ -1,0 +1,11 @@
+<version.xml>
+	<appname>	#menu:login/version	</appname>
+	<version>	v.0.8.11 #587	</version>
+	<showLicense>	0	</showLicense>
+	<ingameHelpVersion>	1	</ingameHelpVersion>
+	<meta>
+		<client>	374424	</client>
+		<overrides>	374708	</overrides>
+		<localization>	374644 EN	</localization>
+	</meta>
+</version.xml>

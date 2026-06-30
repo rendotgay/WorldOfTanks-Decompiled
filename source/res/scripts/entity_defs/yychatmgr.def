@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<root>
+    <BaseMethods>
+        <onVoiceChatCreated>
+            <Arg>MAILBOX</Arg>
+        </onVoiceChatCreated>
+    </BaseMethods>
+</root>

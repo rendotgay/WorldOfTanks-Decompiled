@@ -1,0 +1,31 @@
+<?xml version="1.0" ?>
+<root>
+    <minPlayersInTeam>0</minPlayersInTeam>
+    <maxPlayersInTeam>15</maxPlayersInTeam>
+    <runDelay>30</runDelay>
+    <roundLength>900</roundLength>
+    <winnerIfTimeout>0</winnerIfTimeout>
+    <music>/music/combat/combat</music>
+    <loadingMusic>/music/main_menu/main_menu</loadingMusic>
+    <ambientSound>/ambient/wind/wind</ambientSound>
+    <umbraEnabled>1</umbraEnabled>
+    <batchingEnabled>0</batchingEnabled>
+    <defaultReverbPreset/>
+    <explicitRequestOnly>0</explicitRequestOnly>
+    <defaultGroundEffect>None</defaultGroundEffect>
+    <gameplayTypes>
+        <ctf/>
+        <domination/>
+        <assault>
+            <roundLength>600</roundLength>
+            <winnerIfTimeout>1</winnerIfTimeout>
+        </assault>
+        <nations/>
+        <ctf2/>
+        <domination2/>
+        <assault2>
+            <roundLength>900</roundLength>
+            <winnerIfTimeout>1</winnerIfTimeout>
+        </assault2>
+    </gameplayTypes>
+</root>

@@ -1,0 +1,54 @@
+<?xml version="1.0" ?>
+<root>
+    <name>#arenas:06_ensk/name</name>
+    <description>#arenas:06_ensk/description</description>
+    <geometry>spaces/06_ensk</geometry>
+    <boundingBox>
+        <bottomLeft>-300.0 -300.0</bottomLeft>
+        <upperRight>300.0 300.0</upperRight>
+    </boundingBox>
+    <roundLength>900</roundLength>
+    <minimap>spaces/06_ensk/mmap.dds</minimap>
+    <vehicleCamouflageKind>summer</vehicleCamouflageKind>
+    <defaultGroundEffect>None</defaultGroundEffect>
+    <umbraEnabled>1</umbraEnabled>
+    <batchingEnabled>0</batchingEnabled>
+    <loadingMusic>/music/intro/rus_city</loadingMusic>
+    <gameplayTypes>
+        <ctf>
+            <teamBasePositions>
+                <team1>
+                    <position1>20.299999237060547 249.6999969482422</position1>
+                </team1>
+                <team2>
+                    <position1>19.099998474121094 -248.70001220703125</position1>
+                </team2>
+            </teamBasePositions>
+        </ctf>
+        <domination>
+            <teamSpawnPoints>
+                <team1>
+                    <position>210.894 253.723</position>
+                </team1>
+                <team2>
+                    <position>203.359 -248.108</position>
+                </team2>
+            </teamSpawnPoints>
+            <teamBasePositions>
+                <team1/>
+                <team2/>
+            </teamBasePositions>
+            <controlPoint>-82.76882934570312 2.8762550354003906</controlPoint>
+        </domination>
+        <nations>
+            <teamBasePositions>
+                <team1>
+                    <position1>20.299999237060547 249.6999969482422</position1>
+                </team1>
+                <team2>
+                    <position1>19.099998474121094 -248.70001220703125</position1>
+                </team2>
+            </teamBasePositions>
+        </nations>
+    </gameplayTypes>
+</root>

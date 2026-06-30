@@ -1,0 +1,306 @@
+<?xml version="1.0" ?>
+<root>
+    <crew>
+        <commander/>
+        <gunner/>
+        <driver/>
+        <radioman/>
+        <loader/>
+    </crew>
+    <speedLimits>
+        <forward>35</forward>
+        <backward>15</backward>
+    </speedLimits>
+    <repairCost>4.168</repairCost>
+    <crewXpFactor>1.0</crewXpFactor>
+    <effects>
+        <destruction>largeDestruction</destruction>
+        <explosion>largeExplosion</explosion>
+        <flaming>largeFlaming</flaming>
+        <collision/>
+    </effects>
+    <camouflage>
+        <priceFactor>1.6</priceFactor>
+        <tiling>1 1 0 0</tiling>
+        <exclusionMask>vehicles/german/G51_Lowe/Lowe_CM.dds</exclusionMask>
+    </camouflage>
+    <emblems>
+        <default>germany_cross</default>
+        <lodDist>MEDIUM</lodDist>
+        <alpha>0.82</alpha>
+    </emblems>
+    <horns>
+        <priceFactor>1</priceFactor>
+        <distanceFactor>1</distanceFactor>
+        <volumeFactor>1</volumeFactor>
+    </horns>
+    <hull>
+        <models>
+            <undamaged>vehicles/german/G51_Lowe/normal/lod0/Hull.model</undamaged>
+            <destroyed>vehicles/german/G51_Lowe/crash/lod0/Hull.model</destroyed>
+            <exploded>vehicles/german/G51_Lowe/crash/lod0/Hull.model</exploded>
+        </models>
+        <swinging>
+            <lodDist>FAR</lodDist>
+            <pitchParams>0.22 36.00 0.36 1.00 0.04 0.26</pitchParams>
+            <rollParams>1.00 0.22 36.00 0.36 1.00 0.04 0.26</rollParams>
+            <sensitivityToImpulse>0.18</sensitivityToImpulse>
+        </swinging>
+        <exhaust>
+            <pixie>particles/Tank/engine_exit_gass.xml</pixie>
+            <nodes>HP_Track_Exhaus_1 HP_Track_Exhaus_2</nodes>
+            <rates>5.0 10.0 25.0</rates>
+        </exhaust>
+        <turretPositions>
+            <turret>0.000000 0.89083 0.131444</turret>
+        </turretPositions>
+        <hitTester>
+            <collisionModel>vehicles/german/G51_Lowe/collision/Hull.model</collisionModel>
+        </hitTester>
+        <armor>
+            <armor_1>120</armor_1>
+            <armor_2>100</armor_2>
+            <armor_3>100</armor_3>
+            <armor_4>80</armor_4>
+            <armor_5>80</armor_5>
+            <armor_6>40</armor_6>
+            <armor_7>40</armor_7>
+            <armor_8>0</armor_8>
+            <armor_9>40</armor_9>
+        </armor>
+        <primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
+        <weight>48200</weight>
+        <maxHealth>1320</maxHealth>
+        <ammoBayHealth>
+            <maxHealth>250</maxHealth>
+            <maxRegenHealth>200</maxRegenHealth>
+            <repairCost>1.0</repairCost>
+        </ammoBayHealth>
+        <emblemSlots>
+            <clan>
+                <rayStart>-0.615713 0.529491 3.36916</rayStart>
+                <rayEnd>-0.615713 0.202078 3.13937</rayEnd>
+                <rayUp>0.000000 0.000000 -1</rayUp>
+                <size>0.32</size>
+                <hideIfDamaged>1</hideIfDamaged>
+            </clan>
+        </emblemSlots>
+    </hull>
+    <chassis>
+        <Chassis_Lowe>
+            <userString>#germany_vehicles:Chassis_Lowe</userString>
+            <notInShop>1</notInShop>
+            <tags/>
+            <level>8</level>
+            <price>30000</price>
+            <models>
+                <undamaged>vehicles/german/G51_Lowe/normal/lod0/Chassis.model</undamaged>
+                <destroyed>vehicles/german/G51_Lowe/crash/lod0/Chassis.model</destroyed>
+                <exploded>vehicles/german/G51_Lowe/crash/lod0/Chassis.model</exploded>
+            </models>
+            <traces>
+                <lodDist>FAR</lodDist>
+                <bufferPrefs>largeTank</bufferPrefs>
+                <textureSet>germany_02</textureSet>
+                <size>0.5 1</size>
+            </traces>
+            <tracks>
+                <lodDist>MEDIUM</lodDist>
+                <leftMaterial>track_mat_L_skinned</leftMaterial>
+                <rightMaterial>track_mat_R_skinned</rightMaterial>
+                <textureScale>-0.52</textureScale>
+            </tracks>
+            <wheels>
+                <lodDist>MEDIUM</lodDist>
+                <wheel>
+                    <isLeft>0</isLeft>
+                    <name>WD_R0</name>
+                    <radius>0.4447369873523712</radius>
+                </wheel>
+                <wheel>
+                    <isLeft>0</isLeft>
+                    <name>WD_R1</name>
+                    <radius>0.32539600133895874</radius>
+                </wheel>
+                <group>
+                    <isLeft>0</isLeft>
+                    <template>W_R</template>
+                    <radius>0.39804399013519287</radius>
+                    <startIndex>0</startIndex>
+                    <count>9</count>
+                </group>
+                <wheel>
+                    <isLeft>1</isLeft>
+                    <name>WD_L0</name>
+                    <radius>0.4447369873523712</radius>
+                </wheel>
+                <wheel>
+                    <isLeft>1</isLeft>
+                    <name>WD_L1</name>
+                    <radius>0.32539600133895874</radius>
+                </wheel>
+                <group>
+                    <isLeft>1</isLeft>
+                    <template>W_L</template>
+                    <radius>0.39804399013519287</radius>
+                    <startIndex>0</startIndex>
+                    <count>9</count>
+                </group>
+            </wheels>
+            <drivingWheels>WD_L0 WD_L1</drivingWheels>
+            <effects>
+                <lodDist>MEDIUM</lodDist>
+                <dust>largeTankDust</dust>
+                <mud>largeTankMud</mud>
+            </effects>
+            <sound>/vehicles/tanks/treads/treads_3</sound>
+            <hullPosition>0.0 0.9706649780273438 0.0</hullPosition>
+            <hitTester>
+                <collisionModel>vehicles/german/G51_Lowe/collision/Chassis.model</collisionModel>
+            </hitTester>
+            <armor>
+                <leftTrack>40</leftTrack>
+                <rightTrack>40</rightTrack>
+            </armor>
+            <topRightCarryingPoint>1.49858 2.56171</topRightCarryingPoint>
+            <maxClimbAngle>25</maxClimbAngle>
+            <navmeshGirth>6.0</navmeshGirth>
+            <weight>22000</weight>
+            <maxLoad>99850</maxLoad>
+            <terrainResistance>1.14 1.43 2.29</terrainResistance>
+            <brakeForce>65500</brakeForce>
+            <rotationIsAroundCenter>1</rotationIsAroundCenter>
+            <rotationSpeed>24</rotationSpeed>
+            <shotDispersionFactors>
+                <vehicleMovement>0.2</vehicleMovement>
+                <vehicleRotation>0.2</vehicleRotation>
+            </shotDispersionFactors>
+            <bulkHealthFactor>3.0</bulkHealthFactor>
+            <maxHealth>230</maxHealth>
+            <maxRegenHealth>175</maxRegenHealth>
+            <repairCost>5.0</repairCost>
+        </Chassis_Lowe>
+    </chassis>
+    <turrets0>
+        <Turret_1_Lowe>
+            <userString>#germany_vehicles:Turret_1_Lowe</userString>
+            <notInShop>1</notInShop>
+            <tags/>
+            <level>8</level>
+            <price>30000</price>
+            <models>
+                <undamaged>vehicles/german/G51_Lowe/normal/lod0/Turret_01.model</undamaged>
+                <destroyed>vehicles/german/G51_Lowe/crash/lod0/Turret_01.model</destroyed>
+                <exploded>vehicles/german/G51_Lowe/crash/lod0/Turret_01.model</exploded>
+            </models>
+            <hitTester>
+                <collisionModel>vehicles/german/G51_Lowe/collision/Turret_01.model</collisionModel>
+            </hitTester>
+            <gunPosition>0.000000 0.61721 1.24978</gunPosition>
+            <armor>
+                <armor_1>120</armor_1>
+                <armor_2>60</armor_2>
+                <armor_3>80</armor_3>
+                <armor_4>80</armor_4>
+                <armor_5>80</armor_5>
+                <armor_6>70</armor_6>
+                <armor_7>95</armor_7>
+                <armor_8>0</armor_8>
+            </armor>
+            <primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
+            <weight>15000</weight>
+            <maxHealth>330</maxHealth>
+            <rotationSpeed>23</rotationSpeed>
+            <turretRotatorHealth>
+                <maxHealth>120</maxHealth>
+                <maxRegenHealth>60</maxRegenHealth>
+                <repairCost>1.0</repairCost>
+            </turretRotatorHealth>
+            <circularVisionRadius>400</circularVisionRadius>
+            <surveyingDeviceHealth>
+                <maxHealth>110</maxHealth>
+                <maxRegenHealth>55</maxRegenHealth>
+                <repairCost>2.0</repairCost>
+            </surveyingDeviceHealth>
+            <guns>
+                <_105mm_KwK46_L70>
+                    shared
+                    <maxAmmo>80</maxAmmo>
+                    <models>
+                        <undamaged>vehicles/german/G51_Lowe/normal/lod0/Gun_01.model</undamaged>
+                        <destroyed>vehicles/german/G51_Lowe/crash/lod0/Gun_01.model</destroyed>
+                        <exploded>vehicles/german/G51_Lowe/crash/lod0/Gun_01.model</exploded>
+                    </models>
+                    <hitTester>
+                        <collisionModel>vehicles/german/G51_Lowe/collision/Gun_01.model</collisionModel>
+                    </hitTester>
+                    <armor>
+                        <armor_1>
+                            120
+                            <vehicleDamageFactor>0.0</vehicleDamageFactor>
+                        </armor_1>
+                        <armor_2>
+                            60
+                            <vehicleDamageFactor>0.0</vehicleDamageFactor>
+                        </armor_2>
+                        <armor_3>
+                            40
+                            <vehicleDamageFactor>0.0</vehicleDamageFactor>
+                        </armor_3>
+                        <armor_4>
+                            0
+                            <vehicleDamageFactor>0.0</vehicleDamageFactor>
+                        </armor_4>
+                        <gun>40</gun>
+                    </armor>
+                    <pitchLimits>-38 8</pitchLimits>
+                    <extraPitchLimits>
+                        <back>-38 5 30</back>
+                        <transition>5</transition>
+                    </extraPitchLimits>
+                </_105mm_KwK46_L70>
+            </guns>
+            <emblemSlots>
+                <player>
+                    <rayStart>-1.36412 0.599252 0.481711</rayStart>
+                    <rayEnd>-1.00496 0.473965 0.358022</rayEnd>
+                    <rayUp>0.000000 1 0.000000</rayUp>
+                    <size>0.34</size>
+                    <hideIfDamaged>1</hideIfDamaged>
+                </player>
+                <inscription>
+                    <rayStart>-1.41268 0.588588 -0.321671</rayStart>
+                    <rayEnd>-1.03582 0.463989 -0.272057</rayEnd>
+                    <rayUp>0.000000 1 0.000000</rayUp>
+                    <size>0.78</size>
+                    <hideIfDamaged>1</hideIfDamaged>
+                </inscription>
+                <inscription>
+                    <rayStart>1.41268 0.588588 -0.321671</rayStart>
+                    <rayEnd>1.03582 0.463989 -0.272057</rayEnd>
+                    <rayUp>0.000000 1 0.000000</rayUp>
+                    <size>0.78</size>
+                    <hideIfDamaged>1</hideIfDamaged>
+                </inscription>
+                <player>
+                    <rayStart>1.36412 0.599252 0.481711</rayStart>
+                    <rayEnd>1.00496 0.473965 0.358022</rayEnd>
+                    <rayUp>0.000000 1 0.000000</rayUp>
+                    <size>0.34</size>
+                    <hideIfDamaged>0</hideIfDamaged>
+                </player>
+            </emblemSlots>
+            <showEmblemsOnGun>0</showEmblemsOnGun>
+            <physicsShape>1.000 0.000 1.000 0.000 1.000 0.000 0.500 0.100 0.500 0.500 0.500 0.500 0.600 0.100 0.500</physicsShape>
+        </Turret_1_Lowe>
+    </turrets0>
+    <engines>
+        <Maybach_HL_234P30_Ausf_A>shared</Maybach_HL_234P30_Ausf_A>
+    </engines>
+    <fuelTanks>
+        <Large>shared</Large>
+    </fuelTanks>
+    <radios>
+        <FuG12A>shared</FuG12A>
+    </radios>
+</root>

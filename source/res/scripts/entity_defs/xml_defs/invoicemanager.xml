@@ -1,0 +1,29 @@
+<!-- Auto-generated from binary .def: invoicemanager -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <Persistent>
+      <Arg>  UINT32  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT64  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>  INT32  </Arg>
+    </Persistent>
+    <addInvoice>
+    </addInvoice>
+    <consumer_tag>
+    </consumer_tag>
+  </BaseMethods>
+
+</root>

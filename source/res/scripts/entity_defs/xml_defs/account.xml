@@ -1,0 +1,864 @@
+<!-- Auto-generated from binary .def: account -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  STRING  </Arg>
+      <Arg>  BASE_AND_CLIENTeu_0.8.11  </Arg>
+    </EN¡b>
+    <ClientMethods>
+      <Arg>  STRING  </Arg>
+      <Arg>  BASE_AND_CLIENT`  </Arg>
+    </ClientMethods>
+    <DatabaseLength>
+      <Arg>  STRING  </Arg>
+      <Arg>  `  </Arg>
+    </DatabaseLength>
+    <Default>
+      <Arg>  INT16  </Arg>
+      <Arg>    </Arg>
+    </Default>
+    <Exposed>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </Exposed>
+    <Identifier>
+      <Arg>  UINT64  </Arg>
+      <Arg>    </Arg>
+    </Identifier>
+    <Implements>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </Implements>
+    <Interface>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </Interface>
+    <Persistent>
+      <Arg>  DB_ID  </Arg>
+      <Arg>    </Arg>
+    </Persistent>
+    <acceptUnitAutoSearch>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  ÿ  </Arg>
+    </acceptUnitAutoSearch>
+    <accountType>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  ÿ  </Arg>
+    </accountType>
+    <addPrebattleInvite>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  ÿ  </Arg>
+    </addPrebattleInvite>
+    <addRemoveRareAchievements>
+      <Arg>  STRING  </Arg>
+      <Arg>  $  </Arg>
+    </addRemoveRareAchievements>
+    <attrs>
+      <Arg>  STRING  </Arg>
+      <Arg>  $  </Arg>
+    </attrs>
+    <autoBanTime>
+      <Arg>  UINT64  </Arg>
+      <Arg>    </Arg>
+    </autoBanTime>
+    <clanDBID>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </clanDBID>
+    <createAvatar>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </createAvatar>
+    <createClan>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </createClan>
+    <createCompany>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </createCompany>
+    <createDevPrebattle>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </createDevPrebattle>
+    <createSquad>
+      <Arg>  UINT64  </Arg>
+      <Arg>    </Arg>
+    </createSquad>
+    <createTraining>
+      <Arg>  UINT64  </Arg>
+      <Arg>    </Arg>
+    </createTraining>
+    <createUnitMgr>
+      <Arg>  INT64  </Arg>
+      <Arg>    </Arg>
+    </createUnitMgr>
+    <debugRunMethod>
+      <Arg>  INT64  </Arg>
+      <Arg>    </Arg>
+    </debugRunMethod>
+    <delRestriction>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </delRestriction>
+    <delRoster>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </delRoster>
+    <destroyIfNoKeepers>
+      <Arg>  PPYTHON  </Arg>
+    </destroyIfNoKeepers>
+    <destroySelfForPeriphery>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  BASE_AND_CLIENT(  </Arg>
+    </destroySelfForPeriphery>
+    <doCmdInt2Str>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </doCmdInt2Str>
+    <doCmdInt3>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </doCmdInt3>
+    <doCmdInt4>
+      <Arg>  STRING  </Arg>
+      <Arg>  ãUINT32  </Arg>
+    </doCmdInt4>
+    <doCmdIntArr>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </doCmdIntArr>
+    <doCmdIntArrStrArr>
+      <Arg>  UINT64  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </doCmdIntArrStrArr>
+    <doCmdStr>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </doCmdStr>
+    <doUnitBrowserCmd>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </doUnitBrowserCmd>
+    <doUnitCmd>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </doUnitCmd>
+    <enterLeaveClan>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </enterLeaveClan>
+    <exportToWeb>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </exportToWeb>
+    <extWalletID>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </extWalletID>
+    <extraWriteToDB>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </extraWriteToDB>
+    <fetchPrebattleAutoInvites>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </fetchPrebattleAutoInvites>
+    <freeXP>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </freeXP>
+    <getRoster>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </getRoster>
+    <gold>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </gold>
+    <jabberCredentials>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  PUBLIC_ARENA_INFO  </Arg>
+    </jabberCredentials>
+    <joinUnit>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </joinUnit>
+    <keepAliveFor>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </keepAliveFor>
+    <kickSelf>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </kickSelf>
+    <lastInternalSystemMessageID>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </lastInternalSystemMessageID>
+    <lastSystemMessageID>
+      <Arg>  UINT32  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </lastSystemMessageID>
+    <lastUserMessageID>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </lastUserMessageID>
+    <lockVehicleType>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </lockVehicleType>
+    <logStreamCorruption>
+      <Arg>  STRING  </Arg>
+      <Arg>  f  </Arg>
+    </logStreamCorruption>
+    <makeTradeOfferByClient>
+      <Arg>  STRING  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>    </Arg>
+    </makeTradeOfferByClient>
+    <name>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>   ÔüUINT16INT32  </Arg>
+    </name>
+    <nextOffloadToPeripheryTime>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </nextOffloadToPeripheryTime>
+    <normalizedName>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </normalizedName>
+    <numWalletDeltas>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </numWalletDeltas>
+    <onArenaCreated>
+      <Arg>  UINT64  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </onArenaCreated>
+    <onArenaJoinFailure>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </onArenaJoinFailure>
+    <onArenaJoined>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </onArenaJoined>
+    <onCenterIsLongDisconnected>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </onCenterIsLongDisconnected>
+    <onChatTokenReceived>
+      <Arg>  UINT64  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </onChatTokenReceived>
+    <onCmdResponse>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </onCmdResponse>
+    <onCmdResponseExt>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT64  </Arg>
+      <Arg>    </Arg>
+    </onCmdResponseExt>
+    <onDequeuedRandom>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  ãSTRINGINT32  </Arg>
+    </onDequeuedRandom>
+    <onDequeuedUnitAssembler>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </onDequeuedUnitAssembler>
+    <onEnqueueRandomFailure>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </onEnqueueRandomFailure>
+    <onEnqueueUnitAssemblerFailure>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </onEnqueueUnitAssemblerFailure>
+    <onEnqueuedRandom>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </onEnqueuedRandom>
+    <onEnqueuedUnitAssembler>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </onEnqueuedUnitAssembler>
+    <onIGRTypeChanged>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </onIGRTypeChanged>
+    <onKickedFromArena>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>    </Arg>
+    </onKickedFromArena>
+    <onKickedFromPrebattle>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </onKickedFromPrebattle>
+    <onKickedFromRandomQueue>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>    </Arg>
+    </onKickedFromRandomQueue>
+    <onKickedFromServer>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT64  </Arg>
+      <Arg>    </Arg>
+    </onKickedFromServer>
+    <onKickedFromTutorialQueue>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  	  </Arg>
+    </onKickedFromTutorialQueue>
+    <onKickedFromUnitAssembler>
+      <Arg>  INT16  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </onKickedFromUnitAssembler>
+    <onNeedToJoinToUnitMgr>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  ãSTRING  </Arg>
+    </onNeedToJoinToUnitMgr>
+    <onPrebattleJoinFailure>
+      <Arg>  STRING  </Arg>
+      <Arg>   Ôü  </Arg>
+    </onPrebattleJoinFailure>
+    <onPrebattleJoined>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </onPrebattleJoined>
+    <onPrebattleLeft>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT64  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </onPrebattleLeft>
+    <onPrebattleResponse>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </onPrebattleResponse>
+    <onPrebattleVehicleChanged>
+      <Arg>  UINT16  </Arg>
+      <Arg>    </Arg>
+    </onPrebattleVehicleChanged>
+    <onTutorialCreated>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </onTutorialCreated>
+    <onTutorialDequeued>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </onTutorialDequeued>
+    <onTutorialEnqueueFailure>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  PREBATTLE_INVITE  </Arg>
+    </onTutorialEnqueueFailure>
+    <onTutorialEnqueued>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </onTutorialEnqueued>
+    <onUnitAssemblerSuccess>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </onUnitAssemblerSuccess>
+    <onUnitBrowserError>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>    </Arg>
+    </onUnitBrowserError>
+    <onUnitBrowserResultsSet>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </onUnitBrowserResultsSet>
+    <onUnitBrowserResultsUpdate>
+      <Arg>  STRING  </Arg>
+      <Arg>  ãUINT32  </Arg>
+    </onUnitBrowserResultsUpdate>
+    <onUnitCall>
+      <Arg>  INT32  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </onUnitCall>
+    <onUnitCallOk>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </onUnitCallOk>
+    <onUnitChangedLeader>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </onUnitChangedLeader>
+    <onUnitError>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </onUnitError>
+    <onUnitJoin>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </onUnitJoin>
+    <onUnitLeave>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </onUnitLeave>
+    <onUnitNotify>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT16  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </onUnitNotify>
+    <onUnitUpdate>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  ãINT32UINT32  </Arg>
+    </onUnitUpdate>
+    <onVehicleLeftArena>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </onVehicleLeftArena>
+    <onVoipAccountCreated>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </onVoipAccountCreated>
+    <pdata>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </pdata>
+    <peripheryID>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </peripheryID>
+    <premiumExpiryTime>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>   ÔüINT32INT32STRING  </Arg>
+    </premiumExpiryTime>
+    <processEBankResponse>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </processEBankResponse>
+    <processIGRData>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>  
+  </Arg>
+    </processIGRData>
+    <processInvoices>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </processInvoices>
+    <processSessionTrackerData>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </processSessionTrackerData>
+    <processSpaAttributes>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </processSpaAttributes>
+    <processWalletResponse>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </processWalletResponse>
+    <receiveActiveArenas>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  ãINT32UINT32  </Arg>
+    </receiveActiveArenas>
+    <receiveClanMemberInfo>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </receiveClanMemberInfo>
+    <receiveClanMembersListDiff>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </receiveClanMembersListDiff>
+    <receivePrebattleRoster>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </receivePrebattleRoster>
+    <receiveQueueInfo>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </receiveQueueInfo>
+    <receiveServerStats>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </receiveServerStats>
+    <recenterUnitBrowser>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </recenterUnitBrowser>
+    <releaseClientForLogin>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </releaseClientForLogin>
+    <reloadShop>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  ãINT32UINT32  </Arg>
+    </reloadShop>
+    <requestChatToken>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </requestChatToken>
+    <requiredVersion_81100>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </requiredVersion_81100>
+    <resetDailyLimits>
+      <Arg>  STRING  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </resetDailyLimits>
+    <restoreAccountFromPoint>
+      <Arg>  INT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </restoreAccountFromPoint>
+    <resyncDossiers>
+      <Arg>  UINT32  </Arg>
+      <Arg>  INT64  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </resyncDossiers>
+    <saveTime>
+      <Arg>  UINT32  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </saveTime>
+    <sendPrebattleInvites>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </sendPrebattleInvites>
+    <sendPropertiesTo>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </sendPropertiesTo>
+    <sendUnitInvites>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT64  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </sendUnitInvites>
+    <sendUnitUpdate>
+      <Arg>  UINT32  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </sendUnitUpdate>
+    <serverSettings>
+      <Arg>  UINT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </serverSettings>
+    <setAllRosterSlots>
+      <Arg>  UINT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </setAllRosterSlots>
+    <setAutoBanTime>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </setAutoBanTime>
+    <setChatToken>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </setChatToken>
+    <setFinPassword>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </setFinPassword>
+    <setLoginPriority>
+      <Arg>  UINT32  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </setLoginPriority>
+    <setNextBanLevel>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </setNextBanLevel>
+    <setPlayLimits>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </setPlayLimits>
+    <setRestriction>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  ã  </Arg>
+    </setRestriction>
+    <setRoster>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </setRoster>
+    <setType>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  ã  </Arg>
+    </setType>
+    <showGUI>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </showGUI>
+    <stopKeepingAlive>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </stopKeepingAlive>
+    <subscribeUnitBrowser>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </subscribeUnitBrowser>
+    <syncWallet>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </syncWallet>
+    <unlockVehicleType>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </unlockVehicleType>
+    <unsubscribeUnitBrowser>
+      <Arg>  INT64  </Arg>
+      <Arg>    </Arg>
+    </unsubscribeUnitBrowser>
+    <update>
+      <Arg>  INT64  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </update>
+    <updatePrebattle>
+      <Arg>  INT64  </Arg>
+    </updatePrebattle>
+    <updateVehDossiersCut>
+    </updateVehDossiersCut>
+    <updateVehicleDossiers>
+    </updateVehicleDossiers>
+    <vehDossiersCutVer>
+    </vehDossiersCutVer>
+    <vehDossiersVer>
+    </vehDossiersVer>
+    <ver>
+    </ver>
+    <vhID>
+    </vhID>
+    <vivoxCredentials>
+    </vivoxCredentials>
+    <walletID>
+    </walletID>
+    <wipe>
+    </wipe>
+  </BaseMethods>
+
+</root>

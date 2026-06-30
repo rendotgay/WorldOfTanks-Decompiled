@@ -1,0 +1,55 @@
+<?xml version="1.0" ?>
+<root>
+    <name>#arenas:87_ruinberg_on_fire/name</name>
+    <description>#arenas:87_ruinberg_on_fire/description</description>
+    <geometry>spaces/87_ruinberg_on_fire</geometry>
+    <roundLength>900</roundLength>
+    <boundingBox>
+        <bottomLeft>-400.0 -400.0</bottomLeft>
+        <upperRight>400.0 400.0</upperRight>
+    </boundingBox>
+    <minimap>spaces/87_ruinberg_on_fire/mmap.dds</minimap>
+    <vehicleCamouflageKind>summer</vehicleCamouflageKind>
+    <umbraEnabled>1</umbraEnabled>
+    <batchingEnabled>0</batchingEnabled>
+    <defaultGroundEffect>None</defaultGroundEffect>
+    <loadingMusic>/music/intro/euro_city</loadingMusic>
+    <ambientSound>/wind/wind/wind_autumn_01</ambientSound>
+    <gameplayTypes>
+        <ctf>
+            <teamBasePositions>
+                <team1>
+                    <position1>-66.4000015258789 306.1000061035156</position1>
+                </team1>
+                <team2>
+                    <position1>-83.0 -290.8999938964844</position1>
+                </team2>
+            </teamBasePositions>
+        </ctf>
+        <domination>
+            <teamSpawnPoints>
+                <team1>
+                    <position>64 333</position>
+                </team1>
+                <team2>
+                    <position>270 -330</position>
+                </team2>
+            </teamSpawnPoints>
+            <teamBasePositions>
+                <team1/>
+                <team2/>
+            </teamBasePositions>
+            <controlPoint>-337.1000061035156 -48.50000762939453</controlPoint>
+        </domination>
+        <nations>
+            <teamBasePositions>
+                <team1>
+                    <position1>-66.4000015258789 306.1000061035156</position1>
+                </team1>
+                <team2>
+                    <position1>-83.0 -290.8999938964844</position1>
+                </team2>
+            </teamBasePositions>
+        </nations>
+    </gameplayTypes>
+</root>

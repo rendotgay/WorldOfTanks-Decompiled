@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<root>
+    <Properties>
+        <pdata>
+            <Type>PYTHON</Type>
+            <Flags>BASE</Flags>
+            <Persistent>1</Persistent>
+            <DatabaseLength>10240</DatabaseLength>
+        </pdata>
+        <name>
+            <Type>STRING</Type>
+            <Flags>BASE</Flags>
+            <Persistent>1</Persistent>
+            <DatabaseLength>16</DatabaseLength>
+            <Identifier>1</Identifier>
+        </name>
+    </Properties>
+    <BaseMethods>
+        <registerAccount>
+            <Arg>MAILBOX</Arg>
+            <Arg>STRING</Arg>
+            <Arg>STRING</Arg>
+        </registerAccount>
+        <onVoiceChatCreated>
+            <Arg>MAILBOX</Arg>
+        </onVoiceChatCreated>
+        <increaseUniqueLoginCounter/>
+    </BaseMethods>
+</root>

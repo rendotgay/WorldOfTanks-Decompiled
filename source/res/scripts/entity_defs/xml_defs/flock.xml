@@ -1,0 +1,57 @@
+<!-- Auto-generated from binary .def: flock -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  STRING  </Arg>
+      <Arg>  ALL_CLIENTS  </Arg>
+    </EN¡b>
+    <ClientMethods>
+      <Arg>  STRING  </Arg>
+      <Arg>  ALL_CLIENTS  </Arg>
+    </ClientMethods>
+    <Default>
+      <Arg>  UINT8  </Arg>
+      <Arg>  ALL_CLIENTS  </Arg>
+    </Default>
+    <Editable>
+    </Editable>
+    <Volatile>
+    </Volatile>
+    <animSpeedMax>
+    </animSpeedMax>
+    <animSpeedMin>
+    </animSpeedMin>
+    <deadZoneRadius>
+    </deadZoneRadius>
+    <decisionTime>
+    </decisionTime>
+    <flyAroundCenter>
+    </flyAroundCenter>
+    <height>
+    </height>
+    <modelCount>
+    </modelCount>
+    <modelName>
+    </modelName>
+    <modelName2>
+    </modelName2>
+    <pitchSpeed>
+    </pitchSpeed>
+    <position>
+    </position>
+    <radius>
+    </radius>
+    <rollSpeed>
+    </rollSpeed>
+    <speedAtBottom>
+    </speedAtBottom>
+    <speedAtTop>
+    </speedAtTop>
+    <yaw>
+    </yaw>
+    <yawSpeed>
+    </yawSpeed>
+  </BaseMethods>
+
+</root>

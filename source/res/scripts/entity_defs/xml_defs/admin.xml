@@ -1,0 +1,47 @@
+<!-- Auto-generated from binary .def: admin -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <Implements>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </Implements>
+    <Interface>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </Interface>
+    <Persistent>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </Persistent>
+    <accrename_consumer_tag>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>    </Arg>
+    </accrename_consumer_tag>
+    <admrequest_consumer_tag>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </admrequest_consumer_tag>
+    <ebank_consumer_tag>
+      <Arg>  PINT32ã  </Arg>
+    </ebank_consumer_tag>
+    <onAccountClanResponse>
+    </onAccountClanResponse>
+    <onAccountCloned>
+    </onAccountCloned>
+    <onClanChangedResponse>
+    </onClanChangedResponse>
+    <stats_consumer_tag>
+    </stats_consumer_tag>
+  </BaseMethods>
+
+</root>

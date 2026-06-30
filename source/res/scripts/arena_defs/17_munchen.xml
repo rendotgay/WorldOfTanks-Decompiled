@@ -1,0 +1,43 @@
+<?xml version="1.0" ?>
+<root>
+    <name>#arenas:17_munchen/name</name>
+    <description>#arenas:17_munchen/description</description>
+    <geometry>spaces/17_munchen</geometry>
+    <boundingBox>
+        <bottomLeft>-300.0 -300.0</bottomLeft>
+        <upperRight>300.0 300.0</upperRight>
+    </boundingBox>
+    <roundLength>900</roundLength>
+    <minimap>spaces/17_munchen/mmap.dds</minimap>
+    <vehicleCamouflageKind>summer</vehicleCamouflageKind>
+    <maxPlayersInTeam>15</maxPlayersInTeam>
+    <loadingMusic>/music/intro/Intro_Himmelsdorf</loadingMusic>
+    <water>
+        <texScale>0</texScale>
+        <freqX>0</freqX>
+        <freqZ>0</freqZ>
+    </water>
+    <gameplayTypes>
+        <ctf>
+            <teamBasePositions>
+                <team1>
+                    <position1>-83.66954803466797 -201.7053680419922</position1>
+                </team1>
+                <team2>
+                    <position1>61.929901123046875 242.77532958984375</position1>
+                </team2>
+            </teamBasePositions>
+        </ctf>
+        <nations>
+            <teamBasePositions>
+                <team1>
+                    <position1>-83.66954803466797 -201.7053680419922</position1>
+                </team1>
+                <team2>
+                    <position1>61.929901123046875 242.77532958984375</position1>
+                </team2>
+            </teamBasePositions>
+        </nations>
+    </gameplayTypes>
+    <useAdvancedPhysics>1</useAdvancedPhysics>
+</root>

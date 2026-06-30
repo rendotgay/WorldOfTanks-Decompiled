@@ -1,0 +1,15 @@
+<?xml version="1.0" ?>
+<root>
+    <Properties/>
+    <BaseMethods>
+        <collectStucks>
+            <Arg>PYTHON</Arg>
+        </collectStucks>
+        <collectPresenceTime>
+            <Arg>PYTHON</Arg>
+        </collectPresenceTime>
+        <collectAutoAimBattles>
+            <Arg>PYTHON</Arg>
+        </collectAutoAimBattles>
+    </BaseMethods>
+</root>

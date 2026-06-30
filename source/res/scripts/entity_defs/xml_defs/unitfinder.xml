@@ -1,0 +1,55 @@
+<!-- Auto-generated from binary .def: unitfinder -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <browserMoveCmd>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </browserMoveCmd>
+    <browserRecenter>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </browserRecenter>
+    <browserRestore>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </browserRestore>
+    <browserSubscribe>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </browserSubscribe>
+    <browserUnsubscribe>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </browserUnsubscribe>
+    <unitPublish>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </unitPublish>
+    <unitRestore>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </unitRestore>
+    <unitUnpublish>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </unitUnpublish>
+    <unitUpdate>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </unitUpdate>
+  </BaseMethods>
+
+</root>

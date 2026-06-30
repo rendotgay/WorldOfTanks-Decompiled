@@ -1,0 +1,115 @@
+<!-- Auto-generated from binary .def: areadestructibles -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  UINT16  </Arg>
+      <Arg>  CELL_PUBLIC  </Arg>
+    </EN¡b>
+    <CellMethods>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>  ALL_CLIENTS  </Arg>
+    </CellMethods>
+    <ClientMethods>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>  ALL_CLIENTS  </Arg>
+    </ClientMethods>
+    <TempProperties>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>  ALL_CLIENTS  </Arg>
+    </TempProperties>
+    <_AreaDestructibles__projectileMover>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>  ALL_CLIENTS  </Arg>
+    </_AreaDestructibles__projectileMover>
+    <arena>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  CELL_PUBLIC  </Arg>
+    </arena>
+    <arenaTypeID>
+      <Arg>  ARRAY  </Arg>
+      <Arg>    </Arg>
+    </arenaTypeID>
+    <chunkID>
+      <Arg>  TUPLE  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  CELL_PUBLIC  </Arg>
+    </chunkID>
+    <cp>
+      <Arg>  UINT32  </Arg>
+      <Arg>  CELL_PUBLIC  </Arg>
+    </cp>
+    <createCellNearHere>
+      <Arg>  INT32  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </createCellNearHere>
+    <damageDestructible>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </damageDestructible>
+    <damageDestructibleAndMoveProjectile>
+      <Arg>  PMAILBOX  </Arg>
+    </damageDestructibleAndMoveProjectile>
+    <destroyedFragiles>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  SHOT_IDINT32UINT8  </Arg>
+    </destroyedFragiles>
+    <destroyedModules>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </destroyedModules>
+    <destructibles>
+      <Arg>  TUPLE  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32FLOAT64VECTOR3VECTOR3FLOAT32FLOAT32FLOAT32FLOAT64  </Arg>
+    </destructibles>
+    <fallenColumns>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  SHOT_IDINT32UINT8  </Arg>
+    </fallenColumns>
+    <fallenTrees>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </fallenTrees>
+    <moveProjectile>
+      <Arg>  TUPLE  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32FLOAT64VECTOR3VECTOR3FLOAT32FLOAT32FLOAT32FLOAT64  </Arg>
+    </moveProjectile>
+    <reset>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>   ÔüMAILBOX  </Arg>
+    </reset>
+    <resetCount>
+      <Arg>  MAILBOX  </Arg>
+    </resetCount>
+    <size>
+    </size>
+    <smartDestroy>
+    </smartDestroy>
+    <waters>
+    </waters>
+  </BaseMethods>
+
+</root>

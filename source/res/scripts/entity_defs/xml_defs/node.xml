@@ -1,0 +1,69 @@
+<!-- Auto-generated from binary .def: node -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  PINT32  </Arg>
+    </EN¡b>
+    <addPrebattle>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </addPrebattle>
+    <addUnitMgr>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </addUnitMgr>
+    <baseappID>
+      <Arg>  PMAILBOXPYTHONã  </Arg>
+    </baseappID>
+    <onAccountDestroySelfForPeripheryFailed>
+      <Arg>  POBJECT_IDã  </Arg>
+    </onAccountDestroySelfForPeripheryFailed>
+    <onBroadcastMessage>
+      <Arg>  POBJECT_IDUINT8PYTHONã  </Arg>
+    </onBroadcastMessage>
+    <onResponseEventStatsFromNode>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </onResponseEventStatsFromNode>
+    <onResponseFromPeriphery>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </onResponseFromPeriphery>
+    <proxyCmdToPeriphery>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </proxyCmdToPeriphery>
+    <removePrebattle>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </removePrebattle>
+    <removeUnitMgr>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </removeUnitMgr>
+    <requestEventStatsFromNode>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </requestEventStatsFromNode>
+    <sync>
+      <Arg>  PMAILBOXã  </Arg>
+    </sync>
+    <updatePrebattleInfo>
+      <Arg>  POBJECT_IDã  </Arg>
+    </updatePrebattleInfo>
+  </BaseMethods>
+
+</root>

@@ -1,0 +1,17 @@
+<!-- Auto-generated from binary .def: clusterdismissal -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  PPYTHON  </Arg>
+    </EN¡b>
+    <onCommand>
+      <Arg>  PINT32ã  </Arg>
+    </onCommand>
+    <startDismissal>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+    </startDismissal>
+  </BaseMethods>
+
+</root>

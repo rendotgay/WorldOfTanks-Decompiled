@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<root>
+    <Domain>BASE</Domain>
+    <Properties>
+        <team>
+            <Type>UINT8</Type>
+            <Editable>1</Editable>
+        </team>
+        <preferableType>
+            <Type>STRING</Type>
+            <Editable>1</Editable>
+        </preferableType>
+    </Properties>
+</root>

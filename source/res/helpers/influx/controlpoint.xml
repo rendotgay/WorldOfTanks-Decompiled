@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<root>
+    <ControlPoint>
+        <radius>50</radius>
+        <pointsPerSecond>1.0</pointsPerSecond>
+        <maxPointsPerSecond>3.0</maxPointsPerSecond>
+    </ControlPoint>
+</root>

@@ -1,0 +1,19 @@
+<!-- Auto-generated from binary .def: walletresponselistener -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <Implements>
+    </Implements>
+    <Interface>
+    </Interface>
+    <Persistent>
+    </Persistent>
+    <consumer_tag>
+    </consumer_tag>
+  </BaseMethods>
+
+</root>

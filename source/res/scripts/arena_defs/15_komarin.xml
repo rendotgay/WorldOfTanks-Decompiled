@@ -1,0 +1,43 @@
+<?xml version="1.0" ?>
+<root>
+    <name>#arenas:15_komarin/name</name>
+    <description>#arenas:15_komarin/description</description>
+    <geometry>spaces/15_komarin</geometry>
+    <roundLength>900</roundLength>
+    <boundingBox>
+        <bottomLeft>-400.0 -400.0</bottomLeft>
+        <upperRight>400.0 400.0</upperRight>
+    </boundingBox>
+    <minimap>spaces/15_komarin/mmap.dds</minimap>
+    <vehicleCamouflageKind>summer</vehicleCamouflageKind>
+    <umbraEnabled>1</umbraEnabled>
+    <batchingEnabled>0</batchingEnabled>
+    <gameplayTypes>
+        <ctf>
+            <teamBasePositions>
+                <team1>
+                    <position1>157.19998168945312 -304.8000183105469</position1>
+                </team1>
+                <team2>
+                    <position1>-174.8000030517578 304.3999938964844</position1>
+                </team2>
+            </teamBasePositions>
+        </ctf>
+        <nations>
+            <teamBasePositions>
+                <team1>
+                    <position1>157.19998168945312 -304.8000183105469</position1>
+                </team1>
+                <team2>
+                    <position1>-174.8000030517578 304.3999938964844</position1>
+                </team2>
+            </teamBasePositions>
+        </nations>
+    </gameplayTypes>
+    <loadingMusic>/music/intro/rus_city</loadingMusic>
+    <water>
+        <texScale>0</texScale>
+        <freqX>0</freqX>
+        <freqZ>0</freqZ>
+    </water>
+</root>

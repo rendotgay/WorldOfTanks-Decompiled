@@ -1,0 +1,20 @@
+<!-- Auto-generated from binary .def: antibotstatslogger -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <collectAutoAimBattles>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </collectAutoAimBattles>
+    <collectPresenceTime>
+      <Arg>  PYTHON  </Arg>
+    </collectPresenceTime>
+    <collectStucks>
+    </collectStucks>
+  </BaseMethods>
+
+</root>

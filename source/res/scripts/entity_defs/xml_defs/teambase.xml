@@ -1,0 +1,60 @@
+<!-- Auto-generated from binary .def: teambase -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </EN¡b>
+    <CellMethods>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  CELL_PUBLIC25.0  </Arg>
+    </CellMethods>
+    <Default>
+      <Arg>  UINT8  </Arg>
+      <Arg>  CELL_PUBLIC  </Arg>
+    </Default>
+    <Editable>
+      <Arg>  UINT8  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </Editable>
+    <TempProperties>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  CELL_PRIVATE1.0  </Arg>
+    </TempProperties>
+    <_TeamBase__p>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  CELL_PRIVATE3.0  </Arg>
+    </_TeamBase__p>
+    <arena>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </arena>
+    <baseID>
+      <Arg>  MAILBOX  </Arg>
+    </baseID>
+    <cp>
+    </cp>
+    <createCellNearHere>
+    </createCellNearHere>
+    <isActive>
+    </isActive>
+    <maxPointsPerSecond>
+    </maxPointsPerSecond>
+    <ownerStopsCapturing>
+    </ownerStopsCapturing>
+    <pointsPerSecond>
+    </pointsPerSecond>
+    <radius>
+    </radius>
+    <smartDestroy>
+    </smartDestroy>
+    <start>
+    </start>
+    <stop>
+    </stop>
+    <team>
+    </team>
+  </BaseMethods>
+
+</root>

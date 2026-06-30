@@ -1,0 +1,6 @@
+<?xml version="1.0" ?>
+<root>
+    <system>
+        <loadingScreenGUI>gui/loading_screen.gui</loadingScreenGUI>
+    </system>
+</root>

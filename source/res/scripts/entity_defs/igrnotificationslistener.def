@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<root>
+    <Implements>
+        <Interface>AccountEditor</Interface>
+    </Implements>
+    <Properties>
+        <consumer_tag>
+            <Type>STRING</Type>
+            <Flags>BASE</Flags>
+            <Persistent>0</Persistent>
+        </consumer_tag>
+    </Properties>
+    <BaseMethods/>
+</root>

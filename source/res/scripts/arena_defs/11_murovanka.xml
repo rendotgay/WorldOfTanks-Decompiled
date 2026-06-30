@@ -1,0 +1,55 @@
+<?xml version="1.0" ?>
+<root>
+    <name>#arenas:11_murovanka/name</name>
+    <description>#arenas:11_murovanka/description</description>
+    <geometry>spaces/11_murovanka</geometry>
+    <roundLength>900</roundLength>
+    <boundingBox>
+        <bottomLeft>-400.0 -400.0</bottomLeft>
+        <upperRight>400.0 400.0</upperRight>
+    </boundingBox>
+    <minimap>spaces/11_murovanka/mmap.dds</minimap>
+    <vehicleCamouflageKind>summer</vehicleCamouflageKind>
+    <defaultGroundEffect>None</defaultGroundEffect>
+    <umbraEnabled>1</umbraEnabled>
+    <batchingEnabled>0</batchingEnabled>
+    <loadingMusic>/music/intro/Intro_Malinovka</loadingMusic>
+    <water>
+        <texScale>0</texScale>
+        <freqX>0</freqX>
+        <freqZ>0</freqZ>
+    </water>
+    <gameplayTypes>
+        <ctf>
+            <teamBasePositions>
+                <team1>
+                    <position1>202.8000030517578 296.0999755859375</position1>
+                </team1>
+                <team2>
+                    <position1>-205.00001525878906 -292.79998779296875</position1>
+                </team2>
+            </teamBasePositions>
+        </ctf>
+        <domination>
+            <controlPoint>-336.01788330078125 58.398433685302734</controlPoint>
+            <teamSpawnPoints>
+                <team1>
+                    <position>169.306 314.553</position>
+                </team1>
+                <team2>
+                    <position>144.26 -259.666</position>
+                </team2>
+            </teamSpawnPoints>
+        </domination>
+        <nations>
+            <teamBasePositions>
+                <team1>
+                    <position1>202.8000030517578 296.0999755859375</position1>
+                </team1>
+                <team2>
+                    <position1>-205.00001525878906 -292.79998779296875</position1>
+                </team2>
+            </teamBasePositions>
+        </nations>
+    </gameplayTypes>
+</root>

@@ -1,0 +1,21 @@
+<!-- Auto-generated from binary .def: jabbermgr -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  STRING  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <createClanChatChannel>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </createClanChatChannel>
+    <destroyClanChatChannel>
+      <Arg>  PSTRINGSTRINGã  </Arg>
+    </destroyClanChatChannel>
+    <setClanChannelMembership>
+    </setClanChannelMembership>
+  </BaseMethods>
+
+</root>

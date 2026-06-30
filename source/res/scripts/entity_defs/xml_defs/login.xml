@@ -1,0 +1,42 @@
+<!-- Auto-generated from binary .def: login -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  STRING  </Arg>
+      <Arg>  BASE_AND_CLIENT`  </Arg>
+    </EN¡b>
+    <ClientMethods>
+      <Arg>  PUINT32  </Arg>
+    </ClientMethods>
+    <DatabaseLength>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </DatabaseLength>
+    <Identifier>
+      <Arg>  UINT64  </Arg>
+      <Arg>    </Arg>
+    </Identifier>
+    <Persistent>
+      <Arg>  STRING  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>    </Arg>
+    </Persistent>
+    <accountDBID_s>
+      <Arg>  MAILBOX  </Arg>
+    </accountDBID_s>
+    <loginPriority>
+    </loginPriority>
+    <onAccountClientReleased>
+    </onAccountClientReleased>
+    <onEnqueued>
+    </onEnqueued>
+    <onKickedFromServer>
+    </onKickedFromServer>
+    <onQueueTurn>
+    </onQueueTurn>
+    <receiveLoginQueueNumber>
+    </receiveLoginQueueNumber>
+  </BaseMethods>
+
+</root>

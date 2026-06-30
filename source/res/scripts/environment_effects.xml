@@ -1,0 +1,1126 @@
+<?xml version="1.0" ?>
+<root>
+    <lightSounds>
+        <model>
+            <modelName>speedtree/84_winter/84_dry_tree.spt</modelName>
+            <offset>0 7 0</offset>
+            <hardpoint>HP_1</hardpoint>
+            <event>/trees/trees_close/without_foliage/without_foliage_bush_big_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/84_winter/84_Spruce.spt</modelName>
+            <offset>0 8.5 0</offset>
+            <event>/trees/trees_close/coniferous/coniferous_big_01</event>
+            <event>/trees/trees_far/coniferous/coniferous_big</event>
+        </model>
+        <model>
+            <modelName>speedtree/84_winter/AzaliaPatch_LD.spt</modelName>
+            <offset>0 0.5 0</offset>
+            <event>/trees/trees_close/yellow_trees/yellow_dry_small_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/84_winter/BlackGum_RT1.spt</modelName>
+            <offset>0 9 0</offset>
+            <event>/trees/trees_close/yellow_trees/dry_big_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/84_winter/Bush.spt</modelName>
+            <offset>0 0.5 0</offset>
+            <event>/trees/trees_close/yellow_trees/yellow_dry_small_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/84_winter/Ebereshche.spt</modelName>
+            <offset>0 4 0</offset>
+            <event>/trees/trees_close/without_foliage/without_foliage_bush_big_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/84_winter/Maple_8ok.spt</modelName>
+            <offset>0 7 0</offset>
+            <event>/trees/trees_close/yellow_trees/dry_mid_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/84_winter/Oak_dry4_pushistic.spt</modelName>
+            <offset>0 7 0</offset>
+            <event>/trees/trees_close/without_foliage/without_foliage_bush_big_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/84_winter/Shrub_cluster_2.spt</modelName>
+            <offset>0 0.5 0</offset>
+            <event>/trees/trees_close/yellow_trees/yellow_dry_small_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/84_winter/Spruce.spt</modelName>
+            <offset>0 15 0</offset>
+            <event>/trees/trees_close/coniferous/coniferous_big_01</event>
+            <event>/trees/trees_far/coniferous/coniferous_big</event>
+        </model>
+        <model>
+            <modelName>speedtree/84_winter/Spruce_ex.spt</modelName>
+            <offset>0 5 0</offset>
+            <event>/trees/trees_close/coniferous/coniferous_big_01</event>
+            <event>/trees/trees_far/coniferous/coniferous_big</event>
+        </model>
+        <model>
+            <modelName>speedtree/87_ruinberg_on_fire/BirchFall.spt</modelName>
+            <offset>0 8 0</offset>
+            <hardpoint>HP_1</hardpoint>
+            <event>/trees/trees_close/yellow_trees/yellow_soft_mid_01</event>
+            <event>/trees/trees_far/yellow_trees/yellow_mid_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/87_ruinberg_on_fire/Bush.spt</modelName>
+            <offset>0 0 0</offset>
+            <event>/trees/trees_close/yellow_trees/yellow_dry_small_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/87_ruinberg_on_fire/Bush_1.spt</modelName>
+            <offset>0 0 0</offset>
+            <event>/trees/trees_close/yellow_trees/dry_mid_01</event>
+            <event>/trees/trees_far/yellow_trees/yellow_small_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/87_ruinberg_on_fire/DryTree.spt</modelName>
+            <offset>0 7 0</offset>
+            <event>/trees/trees_close/without_foliage/without_foliage_tree_big_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/87_ruinberg_on_fire/HorseChestnut.spt</modelName>
+            <offset>0 8.5 0</offset>
+            <event>/trees/trees_close/yellow_trees/yellow_dry_big_01</event>
+            <event>/trees/trees_far/yellow_trees/yellow_big_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/87_ruinberg_on_fire/Maple.spt</modelName>
+            <offset>0 8.5 0</offset>
+            <event>/trees/trees_close/yellow_trees/yellow_dry_big_02</event>
+            <event>/trees/trees_far/yellow_trees/yellow_big_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/87_ruinberg_on_fire/Scrub.spt</modelName>
+            <offset>0 7 0</offset>
+            <event>/trees/trees_close/yellow_trees/dry_mid_02</event>
+            <event>/trees/trees_far/yellow_trees/yellow_big_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/87_ruinberg_on_fire/Scrub_1.spt</modelName>
+            <offset>0 6 0</offset>
+            <event>/trees/trees_close/yellow_trees/dry_mid_02</event>
+            <event>/trees/trees_far/yellow_trees/yellow_mid_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/87_ruinberg_on_fire/Shrub.spt</modelName>
+            <offset>0 0 0</offset>
+            <event>/trees/trees_close/yellow_trees/yellow_dry_small_01</event>
+            <event>/trees/trees_far/yellow_trees/yellow_small_01</event>
+        </model>
+        <model>
+            <modelName>speedtree/87_ruinberg_on_fire/Spruce.spt</modelName>
+            <offset>0 9 0</offset>
+            <event>/trees/trees_close/coniferous/coniferous_big_01</event>
+            <event>/trees/trees_far/coniferous/coniferous_big</event>
+        </model>
+    </lightSounds>
+    <birds>
+        <seagull>
+            <modelName>content/Environment/env_birds/seagull.model</modelName>
+            <sound>/ambient/birds/seagulls</sound>
+        </seagull>
+        <eagle>
+            <modelName>content/Environment/env_birds/eagle.model</modelName>
+            <sound>/ambient/birds/eagle</sound>
+        </eagle>
+        <crow>
+            <modelName>content/Environment/env_birds/crow.model</modelName>
+            <sound>/ambient/birds/crows</sound>
+        </crow>
+    </birds>
+    <mapActivities>
+        <airfield_curve>
+            <channel0>
+                <modelName>content/Environment/env712_BF109G/normal/lod0/BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>20.0 20.0</alphaFadeDistances>
+                <effectName>particles/Environment/plane_engine.xml</effectName>
+                <effectHardpoint>HP_0</effectHardpoint>
+                <soundName>/objects/aircraft/aircraft_loop_01</soundName>
+            </channel0>
+            <point>
+                <position>-590.702820 29.999969 0.000000</position>
+                <speed0>30.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-397.15155029296875 26.84507179260254 -173.08599853515625</position>
+                <speed0>30.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-334.61895751953125 26.95261573791504 -157.42547607421875</position>
+                <speed0>30.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-162.23297119140625 36.192928314208984 178.33981323242188</position>
+                <speed0>30.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-92.30323028564453 52.58919906616211 184.3504638671875</position>
+                <speed0>30.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>60.90540313720703 75.83384704589844 -28.169950485229492</position>
+                <speed0>30.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>579.153381 29.999969 199.999756</position>
+                <speed0>30.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </airfield_curve>
+        <airfield_curve1>
+            <channel0>
+                <modelName>content/Environment/env712_BF109G/normal/lod0/BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>20.0 20.0</alphaFadeDistances>
+                <effectHardpoint>HP_0</effectHardpoint>
+                <effectName>particles/Environment/plane_engine.xml</effectName>
+                <soundName>/objects/aircraft/aircraft_loop_01</soundName>
+            </channel0>
+            <point>
+                <position>-582.8455200195312 88.65451049804688 -1.5999999959603883e-05</position>
+                <speed0>50.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-138.55442810058594 59.308807373046875 222.6107177734375</position>
+                <speed0>50.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>90.22484588623047 50.51321029663086 -7.171460151672363</position>
+                <speed0>50.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>596.6867065429688 15.610640525817871 -99.94425964355469</position>
+                <speed0>50.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </airfield_curve1>
+        <new>
+            <channel0>
+                <modelName>content/Environment/env712_BF109G/normal/lod0/BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>1.0 1.0</alphaFadeDistances>
+                <soundName>/ambient/hangar/hangar_15_Bday/aircraft_loop</soundName>
+                <effectHardpoint>HP_0</effectHardpoint>
+            </channel0>
+            <point>
+                <position>-457.7332763671875 21.136383056640625 -282.5845642089844</position>
+                <speed0>20.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-237.30633544921875 52.295433044433594 -260.0166015625</position>
+                <speed0>20.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-260.1533508300781 55.5241813659668 -101.99111938476562</position>
+                <speed0>20.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-436.07562255859375 15.70512866973877 -77.40763092041016</position>
+                <speed0>20.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-496.0403747558594 16.085220336914062 -199.91270446777344</position>
+                <speed0>20.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </new>
+        <abc>
+            <channel0>
+                <modelName>content/Environment/env712_BF109G/normal/lod0/BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>15.0 15.0</alphaFadeDistances>
+            </channel0>
+            <point>
+                <position>-305.3927001953125 31.72757339477539 -56.23624801635742</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-439.5732116699219 12.806330680847168 -197.5038299560547</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-298.4114074707031 55.876548767089844 -152.9971923828125</position>
+                <speed0>15.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>72.42308807373047 17.024370193481445 64.20817565917969</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>91.4068832397461 34.59425735473633 32.86363220214844</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>139.92373657226562 57.4698371887207 -4.3482279777526855</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </abc>
+        <b>
+            <channel0>
+                <modelName>content/Environment/env712_BF109G/normal/lod0/BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>15.0 15.0</alphaFadeDistances>
+                <soundName>/ambient/hangar/hangar_15_Bday/aircraft_loop</soundName>
+                <effectHardpoint>HP_0</effectHardpoint>
+            </channel0>
+            <point>
+                <position>-280.7728271484375 52.403114318847656 -295.079345703125</position>
+                <speed0>20.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>90.51616668701172 16.899616241455078 19.896249771118164</position>
+                <speed0>20.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>45.12116622924805 16.52785873413086 102.81072998046875</position>
+                <speed0>20.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-430.4208679199219 18.707931518554688 -167.86892700195312</position>
+                <speed0>20.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </b>
+        <test_WOTD_19989_01>
+            <channel0>
+                <modelName>content/Environment/env712_BF109G/normal/lod0/BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>15.0 15.0</alphaFadeDistances>
+            </channel0>
+            <point>
+                <position>-304.0119934082031 29.999984741210938 240.86300659179688</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-206.60716247558594 29.999984741210938 230.12098693847656</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-115.85137176513672 29.999984741210938 219.38880920410156</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </test_WOTD_19989_01>
+        <test_WOTD_19989_02>
+            <channel0>
+                <modelName>content/Environment/env712_BF109G/normal/lod0/BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>15.0 15.0</alphaFadeDistances>
+            </channel0>
+            <point>
+                <position>-300.38702392578125 30.00000762939453 188.49464416503906</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-201.69261169433594 30.0 189.27728271484375</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-142.9524383544922 30.0 188.0518035888672</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </test_WOTD_19989_02>
+        <test_WOTD19989_03>
+            <channel0>
+                <modelName>content/Environment/env712_BF109G/normal/lod0/BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>15.0 15.0</alphaFadeDistances>
+            </channel0>
+            <point>
+                <position>-298.15997314453125 30.000015258789062 150.92828369140625</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-204.33998107910156 30.0 156.00225830078125</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-150.804443359375 29.999984741210938 154.3608856201172</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </test_WOTD19989_03>
+        <test_WOTD19989_04>
+            <channel0>
+                <modelName>content/Environment/env712_BF109G/normal/lod0/BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>15.0 15.0</alphaFadeDistances>
+            </channel0>
+            <point>
+                <position>-296.7186279296875 30.0 95.17181396484375</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-228.30104064941406 30.0 98.70970916748047</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-130.10072326660156 30.0 96.4077377319336</position>
+                <speed0>10.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </test_WOTD19989_04>
+        <prohorovka_sc1_a1>
+            <channel0>
+                <modelName>content/Environment/env713_BF109G/normal/lod0/env713_BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/bomber_01</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>-601.596923828125 36.70223617553711 -334.2793884277344</position>
+                <speed0>65.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-13.169068336486816 42.705543518066406 -98.76387786865234</position>
+                <speed0>65.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>325.10247802734375 75.50759887695312 573.3987426757812</position>
+                <speed0>65.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka_sc1_a1>
+        <prohorovka_sc1_a2>
+            <channel0>
+                <modelName>content/Environment/env713_BF109G/normal/lod0/env713_BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/mustang_01</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>-600.4071044921875 51.35211944580078 -306.66552734375</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>5.182868003845215 39.953857421875 -62.77699661254883</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>298.2605895996094 92.94745635986328 565.9649658203125</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka_sc1_a2>
+        <prohorovka_sc1_a3>
+            <channel0>
+                <modelName>content/Environment/env714_LA5FN/normal/lod0/env714_LA5FN.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/yak-3_01</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>-528.862060546875 43.10391616821289 -374.4107971191406</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-1.4979939460754395 57.999080657958984 -177.34901428222656</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>500.3109130859375 103.62744140625 -541.7692260742188</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka_sc1_a3>
+        <prohorovka_sc1_a4>
+            <channel0>
+                <modelName>content/Environment/env714_LA5FN/normal/lod0/env714_LA5FN.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/bomber_02</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>-509.2652587890625 48.71385955810547 -356.8540954589844</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-3.099999958067201e-05 84.16403198242188 -147.2991180419922</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>537.5635375976562 74.95464324951172 -555.218505859375</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka_sc1_a4>
+        <prohorovka_sc1_a5>
+            <channel0>
+                <modelName>content/Environment/env715_IL2_2/normal/lod0/env715_IL2_2.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/mustang_02</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>-528.862060546875 36.40105438232422 -335.5999755859375</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>1.108788013458252 46.35200500488281 -137.3489990234375</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-523.1724853515625 60.30228805541992 573.3987426757812</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka_sc1_a5>
+        <prohorovka1_sc1_a1>
+            <channel0>
+                <modelName>content/Environment/env713_BF109G/normal/lod0/env713_BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/bomber_01</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>561.1318359375 72.53020477294922 -428.26519775390625</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>1.108788013458252 54.11951446533203 -79.99406433105469</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-517.414306640625 74.96371459960938 479.8457946777344</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc1_a1>
+        <prohorovka1_sc1_a2>
+            <channel0>
+                <modelName>content/Environment/env713_BF109G/normal/lod0/env713_BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/mustang_01</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>560.5906982421875 72.42961883544922 -440.0444641113281</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-12.505478858947754 59.078678131103516 -89.7289047241211</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-527.6644897460938 71.79036712646484 470.9405822753906</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc1_a2>
+        <prohorovka1_sc1_a3>
+            <channel0>
+                <modelName>content/Environment/env713_BF109G/normal/lod0/env713_BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>0.0 0.0</alphaFadeDistances>
+                <soundName>/plane/planes/yak-3_01</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>546.8505249023438 64.70442199707031 -455.39434814453125</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>243.34832763671875 53.2755241394043 -268.05889892578125</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>70.77495574951172 47.70690155029297 -215.4217529296875</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-523.1715087890625 67.06837463378906 -562.0686645507812</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc1_a3>
+        <prohorovka1_sc1_a4>
+            <channel0>
+                <modelName>content/Environment/env713_BF109G/normal/lod0/env713_BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/bomber_02</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>544.7328491210938 57.72649002075195 -470.4026794433594</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>248.84710693359375 58.225555419921875 -287.08673095703125</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>70.88651275634766 61.480159759521484 -242.65733337402344</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-523.1720581054688 60.30226135253906 -599.0652465820312</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc1_a4>
+        <prohorovka1_sc1_a5>
+            <channel0>
+                <modelName>content/Environment/env713_BF109G/normal/lod0/env713_BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/mustang_02</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>562.4514770507812 67.9935073852539 -389.3969421386719</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>42.67343521118164 65.01036071777344 -51.82955551147461</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-44.277313232421875 66.49177551269531 108.5628662109375</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>364.4195556640625 60.30226135253906 573.3983154296875</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc1_a5>
+        <prohorovka1_sc1_a6>
+            <channel0>
+                <modelName>content/Environment/env713_BF109G/normal/lod0/env713_BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/yak-3_02</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>562.387451171875 77.44510650634766 -404.7747497558594</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>32.841670989990234 59.20983123779297 -64.26912689208984</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-54.7424430847168 54.05634689331055 114.95402526855469</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>335.2809143066406 73.05879211425781 573.3983154296875</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc1_a6>
+        <prohorovka1_sc2_a1>
+            <channel0>
+                <modelName>content/Environment/env715_IL2_2/normal/lod0/env715_IL2_2.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/yak-3_02</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>-396.3765869140625 63.210750579833984 619.555419921875</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-245.48736572265625 82.86840057373047 -29.404726028442383</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-333.31158447265625 124.00031280517578 -612.2330322265625</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc2_a1>
+        <prohorovka1_sc2_a2>
+            <channel0>
+                <modelName>content/Environment/env715_IL2_2/normal/lod0/env715_IL2_2.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/bomber_01</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>-420.51666259765625 66.72946166992188 624.1712646484375</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-272.20220947265625 73.56678771972656 -25.734895706176758</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-362.0731201171875 130.0438232421875 -608.96337890625</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc2_a2>
+        <prohorovka1_sc2_a3>
+            <channel0>
+                <modelName>content/Environment/env714_LA5FN/normal/lod0/env714_LA5FN.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/mustang_01</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>-355.9767150878906 44.28727722167969 603.5136108398438</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-206.44296264648438 84.53955841064453 -54.517234802246094</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-223.68881225585938 151.1599578857422 -607.4691162109375</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc2_a3>
+        <prohorovka1_sc2_a4>
+            <channel0>
+                <modelName>content/Environment/env714_LA5FN/normal/lod0/env714_LA5FN.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/yak-3_01</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>-469.62445068359375 49.47039031982422 582.8936767578125</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-335.471435546875 71.85868835449219 -16.249683380126953</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-413.3575439453125 162.1044158935547 -590.5889892578125</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc2_a4>
+        <prohorovka1_sc3_a1>
+            <channel0>
+                <modelName>content/Environment/env713_BF109G/normal/lod0/env713_BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/bomber_02</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>72.60408782958984 74.82599639892578 -663.609619140625</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-91.15067291259766 108.3555908203125 125.95051574707031</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-70.19727325439453 191.5079345703125 167.37081909179688</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>647.60498046875 218.44070434570312 -285.40283203125</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc3_a1>
+        <prohorovka1_sc3_a2>
+            <channel0>
+                <modelName>content/Environment/env713_BF109G/normal/lod0/env713_BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/mustang_02</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>49.72868728637695 68.43867492675781 -671.169677734375</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-116.68043518066406 86.20476531982422 67.20108032226562</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-80.56373596191406 155.4066925048828 141.7741241455078</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>620.197021484375 218.44070434570312 -94.08963012695312</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc3_a2>
+        <prohorovka1_sc3_a3>
+            <channel0>
+                <modelName>content/Environment/env714_LA5FN/normal/lod0/env714_LA5FN.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/yak-3_02</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>-768.5853271484375 201.8242645263672 -198.83584594726562</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-331.99554443359375 112.44371795654297 -360.7076721191406</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-49.37636184692383 77.68389892578125 -102.3656997680664</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>618.529541015625 177.91757202148438 -180.76388549804688</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc3_a3>
+        <prohorovka1_sc3_a4>
+            <channel0>
+                <modelName>content/Environment/env714_LA5FN/normal/lod0/env714_LA5FN.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/mustang_02</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>-785.470703125 169.963623046875 -259.9477233886719</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-337.335693359375 132.3243865966797 -348.4664611816406</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-99.65081024169922 50.35602951049805 -137.11972045898438</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>631.5925903320312 248.1083221435547 -126.53514862060547</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc3_a4>
+        <prohorovka1_sc4_a1>
+            <channel0>
+                <modelName>content/Environment/env715_IL2_2/normal/lod0/env715_IL2_2.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/bomber_02</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>28.8087100982666 81.09603118896484 679.8394165039062</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-69.69485473632812 80.5307846069336 -137.34893798828125</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-644.7415771484375 60.30227279663086 -787.4296875</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc4_a1>
+        <prohorovka1_sc4_a2>
+            <channel0>
+                <modelName>content/Environment/env713_BF109G/normal/lod0/env713_BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/bomber_02</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>392.9516296386719 258.57940673828125 609.9436645507812</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>18.526857376098633 96.32667541503906 199.38131713867188</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-37.00835418701172 89.69371795654297 -10.981339454650879</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-708.4240112304688 244.58338928222656 -588.4976196289062</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc4_a2>
+        <prohorovka1_sc4_a3>
+            <channel0>
+                <modelName>content/Environment/env713_BF109G/normal/lod0/env713_BF109G.model</modelName>
+                <rollMagnitude>1.0</rollMagnitude>
+                <rollRelaxation>1.0</rollRelaxation>
+                <oscillationFreqHorz>1.0</oscillationFreqHorz>
+                <oscillationFreqVert>1.0</oscillationFreqVert>
+                <tesselationFactor>50</tesselationFactor>
+                <alphaFadeDistances>35.0 35.0</alphaFadeDistances>
+                <soundName>/plane/planes/mustang_02</soundName>
+                <effectHardpoint>HP_module_0</effectHardpoint>
+                <effectName>particles/Environment/scenarios/plane_engine.xml</effectName>
+            </channel0>
+            <point>
+                <position>422.7272644042969 236.87472534179688 609.9436645507812</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-7.357586860656738 84.66688537597656 199.38131713867188</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-16.49013900756836 94.80809020996094 -10.981339454650879</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+            <point>
+                <position>-708.4240112304688 244.58338928222656 -449.8305969238281</position>
+                <speed0>85.0</speed0>
+                <oscillation0>0.5 0.5</oscillation0>
+            </point>
+        </prohorovka1_sc4_a3>
+    </mapActivities>
+</root>

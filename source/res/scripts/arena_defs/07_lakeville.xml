@@ -1,0 +1,60 @@
+<?xml version="1.0" ?>
+<root>
+    <name>#arenas:07_lakeville/name</name>
+    <description>#arenas:07_lakeville/description</description>
+    <geometry>spaces/07_lakeville</geometry>
+    <boundingBox>
+        <bottomLeft>-400.0 -400.0</bottomLeft>
+        <upperRight>400.0 400.0</upperRight>
+    </boundingBox>
+    <roundLength>900</roundLength>
+    <minimap>spaces/07_lakeville/mmap.dds</minimap>
+    <vehicleCamouflageKind>summer</vehicleCamouflageKind>
+    <maxPlayersInTeam>15</maxPlayersInTeam>
+    <umbraEnabled>1</umbraEnabled>
+    <batchingEnabled>0</batchingEnabled>
+    <defaultGroundEffect>None</defaultGroundEffect>
+    <loadingMusic>/music/intro/Intro_Himmelsdorf</loadingMusic>
+    <water>
+        <texScale>0</texScale>
+        <freqX>0</freqX>
+        <freqZ>0</freqZ>
+    </water>
+    <gameplayTypes>
+        <ctf>
+            <teamBasePositions>
+                <team1>
+                    <position1>-169.51345825195312 319.3512878417969</position1>
+                </team1>
+                <team2>
+                    <position1>-169.51344299316406 -319.0486145019531</position1>
+                </team2>
+            </teamBasePositions>
+        </ctf>
+        <domination>
+            <teamSpawnPoints>
+                <team1>
+                    <position>-169.51345825195312 319.3512878417969</position>
+                </team1>
+                <team2>
+                    <position>-169.51344299316406 -319.0486145019531</position>
+                </team2>
+            </teamSpawnPoints>
+            <teamBasePositions>
+                <team1/>
+                <team2/>
+            </teamBasePositions>
+            <controlPoint>258.89996337890625 -4.20001220703125</controlPoint>
+        </domination>
+        <nations>
+            <teamBasePositions>
+                <team1>
+                    <position1>-169.51345825195312 319.3512878417969</position1>
+                </team1>
+                <team2>
+                    <position1>-169.51344299316406 -319.0486145019531</position1>
+                </team2>
+            </teamBasePositions>
+        </nations>
+    </gameplayTypes>
+</root>

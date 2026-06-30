@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<root>
+    <name>#arenas:44_north_america/name</name>
+    <description>#arenas:44_north_america/description</description>
+    <geometry>spaces/44_north_america</geometry>
+    <boundingBox>
+        <bottomLeft>-500.0 -500.0</bottomLeft>
+        <upperRight>500.0 500.0</upperRight>
+    </boundingBox>
+    <roundLength>900</roundLength>
+    <minimap>spaces/44_north_america/mmap.dds</minimap>
+    <vehicleCamouflageKind>summer</vehicleCamouflageKind>
+    <maxPlayersInTeam>15</maxPlayersInTeam>
+    <loadingMusic>/music/intro/euro_city</loadingMusic>
+    <water>
+        <texScale>0</texScale>
+        <freqX>0</freqX>
+        <freqZ>0</freqZ>
+    </water>
+    <gameplayTypes>
+        <ctf>
+            <teamBasePositions>
+                <team1>
+                    <position1>-356.98712158203125 -329.80633544921875</position1>
+                </team1>
+                <team2>
+                    <position1>300.1930236816406 363.9341735839844</position1>
+                </team2>
+            </teamBasePositions>
+        </ctf>
+        <nations>
+            <teamBasePositions>
+                <team1>
+                    <position1>-356.98712158203125 -329.80633544921875</position1>
+                </team1>
+                <team2>
+                    <position1>300.1930236816406 363.9341735839844</position1>
+                </team2>
+            </teamBasePositions>
+        </nations>
+    </gameplayTypes>
+</root>

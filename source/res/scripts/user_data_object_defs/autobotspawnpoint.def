@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<root>
+    <Domain>BASE</Domain>
+    <Properties>
+        <team>
+            <Type>UINT8</Type>
+            <Editable>1</Editable>
+        </team>
+        <vehicle>
+            <Type>STRING</Type>
+            <Editable>1</Editable>
+        </vehicle>
+        <botName>
+            <Type>STRING</Type>
+            <Editable>1</Editable>
+        </botName>
+        <pathID>
+            <Type>INT8</Type>
+            <Editable>1</Editable>
+        </pathID>
+    </Properties>
+</root>

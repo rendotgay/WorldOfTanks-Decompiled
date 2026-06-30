@@ -1,0 +1,45 @@
+<!-- Auto-generated from binary .def: baseappchatmanager -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  UINT8  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <createPrivateChannel>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </createPrivateChannel>
+    <createUserChannel>
+      <Arg>  UINT8  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </createUserChannel>
+    <receiveMemebersDelta>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </receiveMemebersDelta>
+    <relayCommand>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </relayCommand>
+    <sendChannelsToPeriphery>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </sendChannelsToPeriphery>
+    <setRateOfChannelSendingToPeriphery>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  STRING  </Arg>
+    </setRateOfChannelSendingToPeriphery>
+  </BaseMethods>
+
+</root>

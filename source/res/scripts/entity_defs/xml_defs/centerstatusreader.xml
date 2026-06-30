@@ -1,0 +1,15 @@
+<!-- Auto-generated from binary .def: centerstatusreader -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  PPYTHON  </Arg>
+    </EN¡b>
+    <centersConnectionInfo>
+      <Arg>  PYTHON  </Arg>
+    </centersConnectionInfo>
+    <reconnect>
+    </reconnect>
+  </BaseMethods>
+
+</root>

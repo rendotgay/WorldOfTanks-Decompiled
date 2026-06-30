@@ -1,0 +1,17 @@
+<!-- Auto-generated from binary .def: loginqueue -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <dequeue>
+      <Arg>  OBJECT_ID  </Arg>
+    </dequeue>
+    <enqueue>
+    </enqueue>
+  </BaseMethods>
+
+</root>

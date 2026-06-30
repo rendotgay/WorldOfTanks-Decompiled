@@ -1,0 +1,52 @@
+<?xml version="1.0" ?>
+<root>
+    <name>#arenas:35_steppes/name</name>
+    <description>#arenas:35_steppes/description</description>
+    <geometry>spaces/35_steppes</geometry>
+    <roundLength>900</roundLength>
+    <boundingBox>
+        <bottomLeft>-500.0 -500.0</bottomLeft>
+        <upperRight>500.0 500.0</upperRight>
+    </boundingBox>
+    <minimap>spaces/35_steppes/mmap.dds</minimap>
+    <vehicleCamouflageKind>summer</vehicleCamouflageKind>
+    <umbraEnabled>1</umbraEnabled>
+    <loadingMusic>/music/intro/rus_village</loadingMusic>
+    <gameplayTypes>
+        <ctf>
+            <teamBasePositions>
+                <team1>
+                    <position1>228.2200469970703 -341.9278869628906</position1>
+                </team1>
+                <team2>
+                    <position1>-88.81855773925781 361.86175537109375</position1>
+                </team2>
+            </teamBasePositions>
+        </ctf>
+        <domination>
+            <teamSpawnPoints>
+                <team1>
+                    <position>-146.583 -367.165</position>
+                </team1>
+                <team2>
+                    <position>-436.242 187.123</position>
+                </team2>
+            </teamSpawnPoints>
+            <teamBasePositions>
+                <team1/>
+                <team2/>
+            </teamBasePositions>
+            <controlPoint>372.6614074707031 252.99998474121094</controlPoint>
+        </domination>
+        <nations>
+            <teamBasePositions>
+                <team1>
+                    <position1>228.2200469970703 -341.9278869628906</position1>
+                </team1>
+                <team2>
+                    <position1>-88.81855773925781 361.86175537109375</position1>
+                </team2>
+            </teamBasePositions>
+        </nations>
+    </gameplayTypes>
+</root>

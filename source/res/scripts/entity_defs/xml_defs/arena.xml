@@ -1,0 +1,217 @@
+<!-- Auto-generated from binary .def: arena -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  PUINT16  </Arg>
+    </EN¡b>
+    <CellMethods>
+      <Arg>  PINT32  </Arg>
+    </CellMethods>
+    <TempProperties>
+      <Arg>  PINT32  </Arg>
+    </TempProperties>
+    <_Arena__p>
+      <Arg>  PMAILBOX  </Arg>
+    </_Arena__p>
+    <addBot>
+      <Arg>  PPYTHON  </Arg>
+    </addBot>
+    <addPlayer>
+      <Arg>  PUINT8  </Arg>
+    </addPlayer>
+    <assignAvatarToVehicle>
+      <Arg>  PUINT8  </Arg>
+    </assignAvatarToVehicle>
+    <bonusType>
+      <Arg>  PPYTHON  </Arg>
+    </bonusType>
+    <cp>
+      <Arg>  PUINT8  </Arg>
+    </cp>
+    <createCellNearSelf>
+      <Arg>  UINT8  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </createCellNearSelf>
+    <creator>
+      <Arg>  PUINT8  </Arg>
+    </creator>
+    <doFarCall>
+      <Arg>  PUINT8  </Arg>
+    </doFarCall>
+    <extraData>
+      <Arg>  PPYTHON  </Arg>
+    </extraData>
+    <fogOfWar>
+      <Arg>  STRING  </Arg>
+      <Arg>  CELL_PUBLIC  </Arg>
+    </fogOfWar>
+    <fogOfWarCell>
+      <Arg>  UINT16  </Arg>
+      <Arg>  CELL_PUBLIC  </Arg>
+    </fogOfWarCell>
+    <forceDisclose>
+      <Arg>  PUINT64  </Arg>
+    </forceDisclose>
+    <gameplayID>
+      <Arg>  PPYTHON  </Arg>
+    </gameplayID>
+    <geometry_cell>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </geometry_cell>
+    <guiType>
+      <Arg>  PUINT8OBJECT_IDã  </Arg>
+    </guiType>
+    <notifyVehicleOnObservationByEnemy>
+      <Arg>  POBJECT_IDVECTOR3FLOAT32ã  </Arg>
+    </notifyVehicleOnObservationByEnemy>
+    <onAccountReceivedBattleResults>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </onAccountReceivedBattleResults>
+    <onAllSpaceGeometryLoaded>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </onAllSpaceGeometryLoaded>
+    <onCreateVehicleFailure>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </onCreateVehicleFailure>
+    <onPrebattleDestroyed>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </onPrebattleDestroyed>
+    <onTeamBaseCaptured>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </onTeamBaseCaptured>
+    <onVehicleCreated>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </onVehicleCreated>
+    <onVehicleKilled>
+      <Arg>  POBJECT_IDã  </Arg>
+    </onVehicleKilled>
+    <receiveFarStatusAndPositionUpdate>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </receiveFarStatusAndPositionUpdate>
+    <receiveTeamBasePoints>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </receiveTeamBasePoints>
+    <receiveVehicleFinalStats>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </receiveVehicleFinalStats>
+    <receiveVehicleVisibilityInfo>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </receiveVehicleVisibilityInfo>
+    <registerAvatar>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </registerAvatar>
+    <removeAvatar>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </removeAvatar>
+    <reuse>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </reuse>
+    <roster>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </roster>
+    <roundLength>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </roundLength>
+    <sendArenaStateTo>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </sendArenaStateTo>
+    <sendVehiclePositionTo>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </sendVehiclePositionTo>
+    <setAvatarReady>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  ãUINT8UINT8PYTHONUINT64  </Arg>
+    </setAvatarReady>
+    <setRetransmissionFactorForVehicle>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </setRetransmissionFactorForVehicle>
+    <setTeamKiller>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>    </Arg>
+    </setTeamKiller>
+    <smartDestroy>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </smartDestroy>
+    <state>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </state>
+    <stop>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </stop>
+    <stopByFailure>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  ARENA_ADDPLAYER_INFO  </Arg>
+    </stopByFailure>
+    <typeID>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </typeID>
+    <updateCellappID>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </updateCellappID>
+    <vehicleLockMode>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </vehicleLockMode>
+    <vehicleLockTimeFactors>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </vehicleLockTimeFactors>
+    <voipChannels>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </voipChannels>
+  </BaseMethods>
+
+</root>

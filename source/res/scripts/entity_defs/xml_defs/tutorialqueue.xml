@@ -1,0 +1,30 @@
+<!-- Auto-generated from binary .def: tutorialqueue -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  PMAILBOXã  </Arg>
+    </EN¡b>
+    <addActiveArena>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </addActiveArena>
+    <dequeue>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </dequeue>
+    <enqueue>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>    </Arg>
+    </enqueue>
+    <onArenaCreated>
+      <Arg>  OBJECT_ID  </Arg>
+    </onArenaCreated>
+    <removeArena>
+    </removeArena>
+  </BaseMethods>
+
+</root>

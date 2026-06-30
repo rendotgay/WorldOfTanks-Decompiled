@@ -1,0 +1,41 @@
+<!-- Auto-generated from binary .def: unitassembler -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <dequeueAccount>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>    </Arg>
+    </dequeueAccount>
+    <dequeueUnit>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </dequeueUnit>
+    <enqueueAccount>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </enqueueAccount>
+    <enqueueUnit>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>    </Arg>
+    </enqueueUnit>
+    <onAccountFeedback>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </onAccountFeedback>
+    <onUnitFeedback>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </onUnitFeedback>
+  </BaseMethods>
+
+</root>

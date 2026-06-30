@@ -1,0 +1,23 @@
+<!-- Auto-generated from binary .def: accountregistrator -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <Persistent>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  DB_ID  </Arg>
+    </Persistent>
+    <cloneAccount>
+    </cloneAccount>
+    <consumer_tag>
+    </consumer_tag>
+    <start>
+    </start>
+  </BaseMethods>
+
+</root>

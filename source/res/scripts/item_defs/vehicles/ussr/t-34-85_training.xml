@@ -1,0 +1,305 @@
+<?xml version="1.0" ?>
+<root>
+    <crew>
+        <commander/>
+        <gunner/>
+        <radioman/>
+        <driver/>
+        <loader/>
+    </crew>
+    <speedLimits>
+        <forward>54</forward>
+        <backward>20</backward>
+    </speedLimits>
+    <repairCost>7.04</repairCost>
+    <crewXpFactor>1.0</crewXpFactor>
+    <effects>
+        <destruction>mediumDestruction</destruction>
+        <explosion>mediumExplosion</explosion>
+        <flaming>mediumFlaming</flaming>
+        <collision/>
+    </effects>
+    <camouflage>
+        <priceFactor>1.2</priceFactor>
+        <tiling>1 1 0 0</tiling>
+        <exclusionMask>vehicles/russian/R07_T-34-85/T-34-85_CM.dds</exclusionMask>
+    </camouflage>
+    <emblems>
+        <default>ussr_star</default>
+        <lodDist>MEDIUM</lodDist>
+        <alpha>0.88</alpha>
+    </emblems>
+    <horns>
+        <priceFactor>1</priceFactor>
+        <distanceFactor>1</distanceFactor>
+        <volumeFactor>1</volumeFactor>
+    </horns>
+    <hull>
+        <models>
+            <undamaged>vehicles/russian/R07_T-34-85_training/normal/lod0/Hull.model</undamaged>
+            <destroyed>vehicles/russian/R07_T-34-85_training/crash/lod0/Hull.model</destroyed>
+            <exploded>vehicles/russian/R07_T-34-85_training/crash/lod0/Hull.model</exploded>
+        </models>
+        <swinging>
+            <lodDist>FAR</lodDist>
+            <pitchParams>0.28 34.00 0.42 1.00 0.05 0.30</pitchParams>
+            <rollParams>1.00 0.28 34.00 0.42 1.00 0.05 0.30</rollParams>
+            <sensitivityToImpulse>0.56</sensitivityToImpulse>
+        </swinging>
+        <exhaust>
+            <pixie>particles/Tank/engine_exit_diesel.xml</pixie>
+            <nodes>HP_Track_Exhaus_1 HP_Track_Exhaus_2</nodes>
+            <rates>5.0 10.0 25.0</rates>
+        </exhaust>
+        <turretPositions>
+            <turret>0.001303000026382506 0.6239609718322754 0.6445459723472595</turret>
+        </turretPositions>
+        <hitTester>
+            <collisionModel>vehicles/russian/R07_T-34-85_training/collision/Hull.model</collisionModel>
+        </hitTester>
+        <armor>
+            <armor_1>45</armor_1>
+            <armor_2>90</armor_2>
+            <armor_3>45</armor_3>
+            <armor_4>45</armor_4>
+            <armor_5>20</armor_5>
+            <armor_6>20</armor_6>
+            <armor_7>20</armor_7>
+            <armor_8>0</armor_8>
+            <armor_9>40</armor_9>
+            <armor_10>45</armor_10>
+            <armor_11>45</armor_11>
+            <armor_12>30</armor_12>
+        </armor>
+        <primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
+        <weight>15100</weight>
+        <maxHealth>536</maxHealth>
+        <ammoBayHealth>
+            <maxHealth>140</maxHealth>
+            <maxRegenHealth>90</maxRegenHealth>
+            <repairCost>1.0</repairCost>
+        </ammoBayHealth>
+        <emblemSlots/>
+    </hull>
+    <chassis>
+        <T-34-85Bis2>
+            <userString>#ussr_vehicles:T-34-85Bis</userString>
+            <tags/>
+            <level>6</level>
+            <price>9500.0</price>
+            <notInShop>1</notInShop>
+            <models>
+                <undamaged>vehicles/russian/R07_T-34-85_training/normal/lod0/Chassis.model</undamaged>
+                <destroyed>vehicles/russian/R07_T-34-85_training/crash/lod0/Chassis.model</destroyed>
+                <exploded>vehicles/russian/R07_T-34-85_training/crash/lod0/Chassis.model</exploded>
+            </models>
+            <traces>
+                <lodDist>FAR</lodDist>
+                <bufferPrefs>mediumTank</bufferPrefs>
+                <textureSet>ussr_02</textureSet>
+                <size>0.4 0.52</size>
+            </traces>
+            <tracks>
+                <lodDist>MEDIUM</lodDist>
+                <leftMaterial>track_mat_L_skinned</leftMaterial>
+                <rightMaterial>track_mat_R_skinned</rightMaterial>
+                <textureScale>-0.95</textureScale>
+            </tracks>
+            <wheels>
+                <lodDist>MEDIUM</lodDist>
+                <group>
+                    <isLeft>1</isLeft>
+                    <template>W_L</template>
+                    <radius>0.413</radius>
+                    <startIndex>0</startIndex>
+                    <count>5</count>
+                </group>
+                <group>
+                    <isLeft>0</isLeft>
+                    <template>W_R</template>
+                    <radius>0.413</radius>
+                    <startIndex>0</startIndex>
+                    <count>5</count>
+                </group>
+                <wheel>
+                    <isLeft>1</isLeft>
+                    <name>WD_L0</name>
+                    <radius>0.253</radius>
+                </wheel>
+                <wheel>
+                    <isLeft>1</isLeft>
+                    <name>WD_L1</name>
+                    <radius>0.305</radius>
+                </wheel>
+                <wheel>
+                    <isLeft>0</isLeft>
+                    <name>WD_R0</name>
+                    <radius>0.253</radius>
+                </wheel>
+                <wheel>
+                    <isLeft>0</isLeft>
+                    <name>WD_R1</name>
+                    <radius>0.305</radius>
+                </wheel>
+            </wheels>
+            <drivingWheels>WD_L0 WD_L1</drivingWheels>
+            <effects>
+                <lodDist>MEDIUM</lodDist>
+                <dust>mediumTankDust</dust>
+                <mud>mediumTankMud</mud>
+            </effects>
+            <sound>/vehicles/tanks/treads/treads_2</sound>
+            <hullPosition>-0.001303000026382506 0.9362990260124207 0.07595399767160416</hullPosition>
+            <hitTester>
+                <collisionModel>vehicles/russian/R07_T-34-85_training/collision/Chassis.model</collisionModel>
+            </hitTester>
+            <armor>
+                <leftTrack>20</leftTrack>
+                <rightTrack>20</rightTrack>
+            </armor>
+            <topRightCarryingPoint>1.22718 1.90859</topRightCarryingPoint>
+            <maxClimbAngle>25</maxClimbAngle>
+            <navmeshGirth>6.0</navmeshGirth>
+            <weight>7800</weight>
+            <maxLoad>35300</maxLoad>
+            <terrainResistance>1.1 1.3 2.7</terrainResistance>
+            <brakeForce>36500</brakeForce>
+            <rotationIsAroundCenter>0</rotationIsAroundCenter>
+            <rotationSpeed>38</rotationSpeed>
+            <shotDispersionFactors>
+                <vehicleMovement>0.22</vehicleMovement>
+                <vehicleRotation>0.22</vehicleRotation>
+            </shotDispersionFactors>
+            <bulkHealthFactor>3.0</bulkHealthFactor>
+            <maxHealth>120</maxHealth>
+            <maxRegenHealth>90</maxRegenHealth>
+            <repairCost>5.0</repairCost>
+        </T-34-85Bis2>
+    </chassis>
+    <turrets0>
+        <T-34_mod_100_2>
+            <userString>#ussr_vehicles:T-34_mod_100</userString>
+            <shortUserString>#ussr_vehicles:T-34_mod_100_short</shortUserString>
+            <tags/>
+            <level>7</level>
+            <price>15550.0</price>
+            <notInShop>1</notInShop>
+            <models>
+                <undamaged>vehicles/russian/R07_T-34-85_training/normal/lod0/Turret_02.model</undamaged>
+                <destroyed>vehicles/russian/R07_T-34-85_training/crash/lod0/Turret_02.model</destroyed>
+                <exploded>vehicles/russian/R07_T-34-85_training/crash/lod0/Turret_02.model</exploded>
+            </models>
+            <hitTester>
+                <collisionModel>vehicles/russian/R07_T-34-85_training/collision/Turret_02.model</collisionModel>
+            </hitTester>
+            <gunPosition>0.000000 0.484693 1.00927</gunPosition>
+            <armor>
+                <armor_1>90</armor_1>
+                <armor_2>75</armor_2>
+                <armor_3>75</armor_3>
+                <armor_4>52</armor_4>
+                <armor_5>90</armor_5>
+                <armor_6>15</armor_6>
+                <armor_7>0</armor_7>
+                <armor_8>20</armor_8>
+                <armor_9>15</armor_9>
+                <armor_10>20</armor_10>
+                <armor_11>60</armor_11>
+            </armor>
+            <primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
+            <weight>7800</weight>
+            <maxHealth>184</maxHealth>
+            <rotationSpeed>46</rotationSpeed>
+            <turretRotatorHealth>
+                <maxHealth>120</maxHealth>
+                <maxRegenHealth>60</maxRegenHealth>
+                <repairCost>1.0</repairCost>
+            </turretRotatorHealth>
+            <circularVisionRadius>360</circularVisionRadius>
+            <surveyingDeviceHealth>
+                <maxHealth>80</maxHealth>
+                <maxRegenHealth>40</maxRegenHealth>
+                <repairCost>1.0</repairCost>
+            </surveyingDeviceHealth>
+            <guns>
+                <_85mm_ZiS_S-53T>
+                    shared
+                    <maxAmmo>60</maxAmmo>
+                    <models>
+                        <undamaged>vehicles/russian/R07_T-34-85_training/normal/lod0/Gun_07.model</undamaged>
+                        <destroyed>vehicles/russian/R07_T-34-85_training/crash/lod0/Gun_07.model</destroyed>
+                        <exploded>vehicles/russian/R07_T-34-85_training/crash/lod0/Gun_07.model</exploded>
+                    </models>
+                    <hitTester>
+                        <collisionModel>vehicles/russian/R07_T-34-85_training/collision/Gun_07.model</collisionModel>
+                    </hitTester>
+                    <armor>
+                        <armor_1>
+                            115
+                            <vehicleDamageFactor>0.0</vehicleDamageFactor>
+                        </armor_1>
+                        <armor_2>
+                            90
+                            <vehicleDamageFactor>0.0</vehicleDamageFactor>
+                        </armor_2>
+                        <armor_3>
+                            20
+                            <vehicleDamageFactor>0.0</vehicleDamageFactor>
+                        </armor_3>
+                        <gun>30</gun>
+                    </armor>
+                    <shotDispersionRadius>0.42</shotDispersionRadius>
+                    <reloadTime>5</reloadTime>
+                    <aimingTime>3.5</aimingTime>
+                    <pitchLimits>-22 7</pitchLimits>
+                    <shotDispersionFactors>
+                        <turretRotation>0.14</turretRotation>
+                        <afterShot>6.0</afterShot>
+                        <whileGunDamaged>2.0</whileGunDamaged>
+                    </shotDispersionFactors>
+                </_85mm_ZiS_S-53T>
+            </guns>
+            <emblemSlots>
+                <player>
+                    <rayStart>1.02574 0.538018 -0.805477</rayStart>
+                    <rayEnd>0.6701 0.393186 -0.693483</rayEnd>
+                    <rayUp>0.000000 1 0.000000</rayUp>
+                    <size>0.32</size>
+                    <hideIfDamaged>0</hideIfDamaged>
+                </player>
+                <player>
+                    <rayStart>-1.02574 0.538018 -0.805477</rayStart>
+                    <rayEnd>-0.6701 0.393186 -0.693483</rayEnd>
+                    <rayUp>0.000000 1 0.000000</rayUp>
+                    <size>0.32</size>
+                    <hideIfDamaged>0</hideIfDamaged>
+                </player>
+                <inscription>
+                    <rayStart>-1.00044 0.637019 0.328774</rayStart>
+                    <rayEnd>-0.6489260196685791 0.4766690135002136 0.2252179980278015</rayEnd>
+                    <rayUp>0.000000 1 0.000000</rayUp>
+                    <size>0.76</size>
+                    <hideIfDamaged>1</hideIfDamaged>
+                </inscription>
+                <inscription>
+                    <rayStart>1.00044 0.637019 0.328774</rayStart>
+                    <rayEnd>0.6489260196685791 0.4766690135002136 0.2252179980278015</rayEnd>
+                    <rayUp>0.000000 1 0.000000</rayUp>
+                    <size>0.76</size>
+                    <hideIfDamaged>1</hideIfDamaged>
+                </inscription>
+            </emblemSlots>
+            <showEmblemsOnGun>0</showEmblemsOnGun>
+            <physicsShape>1.000 0.000 1.000 0.000 1.000 0.000 0.500 0.100 0.500 0.500 0.500 0.500 0.600 0.100 0.500</physicsShape>
+        </T-34_mod_100_2>
+    </turrets0>
+    <engines>
+        <V-54K_T>shared</V-54K_T>
+    </engines>
+    <fuelTanks>
+        <Average>shared</Average>
+    </fuelTanks>
+    <radios>
+        <_9RM_T>shared</_9RM_T>
+    </radios>
+</root>

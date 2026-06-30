@@ -1,0 +1,59 @@
+<?xml version="1.0" ?>
+<root>
+    <name>#arenas:29_el_hallouf/name</name>
+    <description>#arenas:29_el_hallouf/description</description>
+    <geometry>spaces/29_el_hallouf</geometry>
+    <boundingBox>
+        <bottomLeft>-500.0 -500.0</bottomLeft>
+        <upperRight>500.0 500.0</upperRight>
+    </boundingBox>
+    <roundLength>900</roundLength>
+    <minimap>spaces/29_el_hallouf/mmap.dds</minimap>
+    <vehicleCamouflageKind>desert</vehicleCamouflageKind>
+    <maxPlayersInTeam>15</maxPlayersInTeam>
+    <umbraEnabled>1</umbraEnabled>
+    <batchingEnabled>0</batchingEnabled>
+    <loadingMusic>/music/intro/desert</loadingMusic>
+    <water>
+        <texScale>0</texScale>
+        <freqX>0</freqX>
+        <freqZ>0</freqZ>
+    </water>
+    <gameplayTypes>
+        <ctf>
+            <teamBasePositions>
+                <team2>
+                    <position1>-338.5831604003906 -319.30743408203125</position1>
+                </team2>
+                <team1>
+                    <position1>299.2559814453125 319.4059753417969</position1>
+                </team1>
+            </teamBasePositions>
+        </ctf>
+        <domination>
+            <teamSpawnPoints>
+                <team1>
+                    <position>-282.669 -397.303</position>
+                </team1>
+                <team2>
+                    <position>423.962 287.062</position>
+                </team2>
+            </teamSpawnPoints>
+            <controlPoint>-237.5198516845703 278.37335205078125</controlPoint>
+            <teamBasePositions>
+                <team1/>
+                <team2/>
+            </teamBasePositions>
+        </domination>
+        <nations>
+            <teamBasePositions>
+                <team2>
+                    <position1>-338.5831604003906 -319.30743408203125</position1>
+                </team2>
+                <team1>
+                    <position1>299.2559814453125 319.4059753417969</position1>
+                </team1>
+            </teamBasePositions>
+        </nations>
+    </gameplayTypes>
+</root>

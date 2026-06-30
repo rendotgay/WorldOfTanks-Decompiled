@@ -1,0 +1,61 @@
+<?xml version="1.0" ?>
+<root>
+    <name>#arenas:05_prohorovka/name</name>
+    <description>#arenas:05_prohorovka/description</description>
+    <geometry>spaces/05_prohorovka</geometry>
+    <boundingBox>
+        <bottomLeft>-500.0 -500.0</bottomLeft>
+        <upperRight>500.0 500.0</upperRight>
+    </boundingBox>
+    <roundLength>900</roundLength>
+    <minimap>spaces/05_prohorovka/mmap.dds</minimap>
+    <vehicleCamouflageKind>summer</vehicleCamouflageKind>
+    <umbraEnabled>1</umbraEnabled>
+    <batchingEnabled>0</batchingEnabled>
+    <defaultGroundEffect>ground</defaultGroundEffect>
+    <loadingMusic>/music/intro/rus_village</loadingMusic>
+    <water>
+        <texScale>0</texScale>
+        <freqX>0</freqX>
+        <freqZ>0</freqZ>
+    </water>
+    <gameplayTypes>
+        <ctf>
+            <teamBasePositions>
+                <team1>
+                    <position1>-125.10002136230469 448.30010986328125</position1>
+                </team1>
+                <team2>
+                    <position1>51.59999084472656 -447.0</position1>
+                </team2>
+            </teamBasePositions>
+        </ctf>
+        <domination>
+            <teamSpawnPoints>
+                <team1>
+                    <position>-37.348 393.967</position>
+                    <position>-229.021 417.866</position>
+                </team1>
+                <team2>
+                    <position>10.414 -410.010</position>
+                    <position>-331.576 -428.692</position>
+                </team2>
+            </teamSpawnPoints>
+            <teamBasePositions>
+                <team1/>
+                <team2/>
+            </teamBasePositions>
+            <controlPoint>171.05838012695312 16.351451873779297</controlPoint>
+        </domination>
+        <nations>
+            <teamBasePositions>
+                <team1>
+                    <position1>-125.10002136230469 448.30010986328125</position1>
+                </team1>
+                <team2>
+                    <position1>51.59999084472656 -447.0</position1>
+                </team2>
+            </teamBasePositions>
+        </nations>
+    </gameplayTypes>
+</root>

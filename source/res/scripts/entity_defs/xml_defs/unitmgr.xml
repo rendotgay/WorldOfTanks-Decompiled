@@ -1,0 +1,137 @@
+<!-- Auto-generated from binary .def: unitmgr -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  PUINT64  </Arg>
+    </EN¡b>
+    <addInvite>
+      <Arg>  PPYTHON  </Arg>
+    </addInvite>
+    <addPlayer>
+      <Arg>  UINT32  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  	  </Arg>
+    </addPlayer>
+    <addUnit>
+      <Arg>  PUINT32INT32MAILBOXUINT64UINT32PYTHONINT32ãã  </Arg>
+    </addUnit>
+    <callUnitMethod>
+      <Arg>  INT32  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>    </Arg>
+    </callUnitMethod>
+    <callUnitPlayerMethod>
+      <Arg>  INT32  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </callUnitPlayerMethod>
+    <checkPlayerJoined>
+      <Arg>  INT32  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </checkPlayerJoined>
+    <onArenaCreated>
+      <Arg>  UINT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </onArenaCreated>
+    <onArenaFinished>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </onArenaFinished>
+    <onDequeuedRandom>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>    </Arg>
+    </onDequeuedRandom>
+    <onDequeuedUnitAssembler>
+      <Arg>  UINT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </onDequeuedUnitAssembler>
+    <onEnqueuedRandom>
+      <Arg>  UINT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </onEnqueuedRandom>
+    <onEnqueuedUnitAssembler>
+      <Arg>  PINT32MAILBOXã  </Arg>
+    </onEnqueuedUnitAssembler>
+    <onKickedFromRandomQueue>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </onKickedFromRandomQueue>
+    <onKickedFromUnitAssembler>
+      <Arg>  UINT32  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </onKickedFromUnitAssembler>
+    <onPlayerInArena>
+      <Arg>  UINT32  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </onPlayerInArena>
+    <onPublish>
+      <Arg>  UINT32  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </onPublish>
+    <onPublisherError>
+      <Arg>  UINT32  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </onPublisherError>
+    <onUnitAssembled>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </onUnitAssembled>
+    <onUnpublish>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  PREBATTLE_RESULTS  </Arg>
+      <Arg>    </Arg>
+    </onUnpublish>
+    <removePlayer>
+      <Arg>  INT32  </Arg>
+      <Arg>  STRING  </Arg>
+    </removePlayer>
+    <setIgnoreList>
+    </setIgnoreList>
+    <startAutoSearch>
+    </startAutoSearch>
+    <startBattle>
+    </startBattle>
+    <stopAutoSearch>
+    </stopAutoSearch>
+    <stopBattle>
+    </stopBattle>
+    <updatePlayerInfo>
+    </updatePlayerInfo>
+  </BaseMethods>
+
+</root>

@@ -1,0 +1,147 @@
+<!-- Auto-generated from binary .def: clan -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </EN¡b>
+    <DatabaseLength>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </DatabaseLength>
+    <Identifier>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </Identifier>
+    <Implements>
+      <Arg>  STRING  </Arg>
+      <Arg>     </Arg>
+    </Implements>
+    <Interface>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </Interface>
+    <Persistent>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </Persistent>
+    <TempProperties>
+      <Arg>  DB_ID  </Arg>
+      <Arg>    </Arg>
+    </TempProperties>
+    <abbreviation>
+      <Arg>  DB_ID  </Arg>
+      <Arg>    </Arg>
+    </abbreviation>
+    <broadcastSystemMessage>
+      <Arg>  DB_ID  </Arg>
+      <Arg>    </Arg>
+    </broadcastSystemMessage>
+    <broadcastToOnlineMembers>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </broadcastToOnlineMembers>
+    <chatChannelDBID>
+      <Arg>  UINT16  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </chatChannelDBID>
+    <creationTime>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>    </Arg>
+    </creationTime>
+    <description>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </description>
+    <exportToWeb>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </exportToWeb>
+    <keepAlive>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </keepAlive>
+    <leaderDBID>
+      <Arg>  DB_ID  </Arg>
+      <Arg>    </Arg>
+    </leaderDBID>
+    <motto>
+      <Arg>  STRING  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </motto>
+    <name>
+      <Arg>  UINT8  </Arg>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </name>
+    <normalizedName>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </normalizedName>
+    <onChatChannelCreated>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </onChatChannelCreated>
+    <pdata>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </pdata>
+    <processInvoices>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+      <Arg>    </Arg>
+    </processInvoices>
+    <receiveProperties>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT32  </Arg>
+    </receiveProperties>
+    <resetLeaderChangeCooldown>
+    </resetLeaderChangeCooldown>
+    <sendGold>
+    </sendGold>
+    <sendMemberInfoTo>
+    </sendMemberInfoTo>
+    <sendPropertiesTo>
+    </sendPropertiesTo>
+    <setDescriptionAndMotto>
+    </setDescriptionAndMotto>
+    <setMemberFlags>
+    </setMemberFlags>
+    <setMemberLanguage>
+    </setMemberLanguage>
+    <vhID>
+    </vhID>
+  </BaseMethods>
+
+</root>

@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<root>
+    <plugin>
+        <name>!VST Ultrafunk fxWahwah R3</name>
+        <parameters>
+            <parameter>
+                <index>1</index>
+                <value>0.5</value>
+            </parameter>
+            <parameter>
+                <index>3</index>
+                <value>0.1</value>
+            </parameter>
+            <parameter>
+                <index>4</index>
+                <value>0.2</value>
+            </parameter>
+        </parameters>
+    </plugin>
+    <plugin>
+        <name>FX2</name>
+        <parameters>
+            <parameter>
+                <index>2</index>
+                <value>0.7</value>
+            </parameter>
+        </parameters>
+    </plugin>
+</root>

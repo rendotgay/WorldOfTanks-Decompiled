@@ -1,0 +1,418 @@
+<!-- Auto-generated from binary .def: vehicle -->
+<root>
+
+  <BaseMethods>
+    <EN¡b>
+      <Arg>  UINT16  </Arg>
+      <Arg>  ALL_CLIENTS  </Arg>
+    </EN¡b>
+    <CellMethods>
+      <Arg>  INT16  </Arg>
+      <Arg>  ALL_CLIENTS  </Arg>
+    </CellMethods>
+    <ClientMethods>
+      <Arg>  TUPLE  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  ALL_CLIENTS  </Arg>
+    </ClientMethods>
+    <DetailDistance>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  ALL_CLIENTS  </Arg>
+    </DetailDistance>
+    <Exposed>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  EXTRA_IDALL_CLIENTS  </Arg>
+    </Exposed>
+    <IsReliable>
+      <Arg>  TUPLE  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  CELL_PUBLIC  </Arg>
+    </IsReliable>
+    <LoDLevels>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  CELL_PUBLIC  </Arg>
+    </LoDLevels>
+    <SendLatestOnly>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  CELL_PUBLIC  </Arg>
+    </SendLatestOnly>
+    <TempProperties>
+      <Arg>  FLOAT64  </Arg>
+      <Arg>  CELL_PUBLIC  </Arg>
+    </TempProperties>
+    <Volatile>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  CELL_PUBLIC  </Arg>
+    </Volatile>
+    <_EntityUtils__eventListeners>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  CELL_PUBLIC  </Arg>
+    </_EntityUtils__eventListeners>
+    <_EntityUtils__timers>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </_EntityUtils__timers>
+    <_Vehicle__p>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </_Vehicle__p>
+    <_extras>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </_extras>
+    <accountDBID>
+      <Arg>  TUPLE  </Arg>
+      <Arg>  STRING  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </accountDBID>
+    <ammo>
+      <Arg>  INT32  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </ammo>
+    <arena>
+      <Arg>  INT32  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </arena>
+    <arenaBase>
+      <Arg>  PYTHON  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </arenaBase>
+    <arenaBonusType>
+      <Arg>  UINT64  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </arenaBonusType>
+    <arenaTypeID>
+      <Arg>  UINT8  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </arenaTypeID>
+    <arenaUniqueID>
+      <Arg>  DB_ID  </Arg>
+      <Arg>  CELL_PRIVATE  </Arg>
+    </arenaUniqueID>
+    <attrs>
+      <Arg>  PUINT8  </Arg>
+    </attrs>
+    <avatar>
+      <Arg>  PMAILBOX	  </Arg>
+    </avatar>
+    <bbox>
+      <Arg>  INT16  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </bbox>
+    <changeSetting>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </changeSetting>
+    <cp>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </cp>
+    <createCellNearHere>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT64  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </createCellNearHere>
+    <crewCompactDescrs>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </crewCompactDescrs>
+    <damageStickers>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </damageStickers>
+    <detectedVehicles>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  d  </Arg>
+    </detectedVehicles>
+    <engineMode>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  d&  </Arg>
+    </engineMode>
+    <gunAnglesPacked>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </gunAnglesPacked>
+    <health>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>    </Arg>
+    </health>
+    <historyLoggingFlags>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </historyLoggingFlags>
+    <hyst>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </hyst>
+    <invisibility>
+      <Arg>  UINT8  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </invisibility>
+    <isClientConnected>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>    </Arg>
+    </isClientConnected>
+    <isCrewActive>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </isCrewActive>
+    <isDevBot>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </isDevBot>
+    <isStrafing>
+      <Arg>  STRING  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>    </Arg>
+    </isStrafing>
+    <label>
+      <Arg>  INT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </label>
+    <lastDamagedByEnemyTime>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </lastDamagedByEnemyTime>
+    <level>
+      <Arg>  PMAILBOXã  </Arg>
+    </level>
+    <moveWith>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </moveWith>
+    <mover>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </mover>
+    <onBattleRunning>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>    </Arg>
+    </onBattleRunning>
+    <onClientConnected>
+      <Arg>  TUPLE  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </onClientConnected>
+    <onCreateCellSuccess>
+      <Arg>  TUPLE  </Arg>
+      <Arg>    </Arg>
+    </onCreateCellSuccess>
+    <onEnemyVehicleBecameMovingOrStill>
+      <Arg>  TUPLE  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32POSITION_AND_RADIO
+  </Arg>
+    </onEnemyVehicleBecameMovingOrStill>
+    <onEnemyVehicleShot>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  INT32  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  POSITION_AND_RADIO
+  </Arg>
+    </onEnemyVehicleShot>
+    <onHealthChanged>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  VECTOR3  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </onHealthChanged>
+    <onObservedByEnemy>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </onObservedByEnemy>
+    <onPushed>
+      <Arg>  INT32  </Arg>
+      <Arg>  UINT16  </Arg>
+      <Arg>    </Arg>
+    </onPushed>
+    <onRammedByAlly>
+      <Arg>  POBJECT_IDINT32INT32INT32UINT8UINT8ã  </Arg>
+    </onRammedByAlly>
+    <onStaticCollision>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </onStaticCollision>
+    <onTeamBaseCaptured>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </onTeamBaseCaptured>
+    <p>
+      <Arg>  PFLOAT32ã  </Arg>
+    </p>
+    <pitch>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </pitch>
+    <position>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </position>
+    <publicInfo>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </publicInfo>
+    <publicStateModifiers>
+      <Arg>  ARRAY  </Arg>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>    </Arg>
+    </publicStateModifiers>
+    <radioDistance>
+      <Arg>  FLOAT32  </Arg>
+      <Arg>    </Arg>
+    </radioDistance>
+    <rammingBonus>
+      <Arg>  OBJECT_ID  </Arg>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </rammingBonus>
+    <receiveAssistsFromArena>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </receiveAssistsFromArena>
+    <receiveAttackResults>
+      <Arg>  STRING  </Arg>
+      <Arg>    </Arg>
+    </receiveAttackResults>
+    <receiveExplosion>
+      <Arg>  UINT8  </Arg>
+      <Arg>    </Arg>
+    </receiveExplosion>
+    <receiveFakeShot>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </receiveFakeShot>
+    <receiveFinalStats>
+      <Arg>  PYTHON  </Arg>
+      <Arg>    </Arg>
+    </receiveFinalStats>
+    <receiveFirstDetectionsFromArena>
+      <Arg>  MAILBOX  </Arg>
+      <Arg>    </Arg>
+    </receiveFirstDetectionsFromArena>
+    <receiveHitAssistBonus>
+      <Arg>  PYTHON  </Arg>
+    </receiveHitAssistBonus>
+    <receiveMiss>
+    </receiveMiss>
+    <receivePressure>
+    </receivePressure>
+    <receiveRamming>
+    </receiveRamming>
+    <receiveShot>
+    </receiveShot>
+    <receiveTaggedDestructibleKill>
+    </receiveTaggedDestructibleKill>
+    <receiveTeamBasePoints>
+    </receiveTeamBasePoints>
+    <registerObserver>
+    </registerObserver>
+    <replenishAmmo>
+    </replenishAmmo>
+    <requestDamagedDevicesFromFor>
+    </requestDamagedDevicesFromFor>
+    <roll>
+    </roll>
+    <sendDamagedDevicesTo>
+    </sendDamagedDevicesTo>
+    <sendFinalStats>
+    </sendFinalStats>
+    <sendPositionsToClient>
+    </sendPositionsToClient>
+    <sendVisibilityDevelopmentInfo>
+    </sendVisibilityDevelopmentInfo>
+    <setAutoBotPaths>
+    </setAutoBotPaths>
+    <setAvatar>
+    </setAvatar>
+    <setDevelopmentFeature>
+    </setDevelopmentFeature>
+    <setHonorTitle>
+    </setHonorTitle>
+    <shoot>
+    </shoot>
+    <showDamageFromExplosion>
+    </showDamageFromExplosion>
+    <showDamageFromShot>
+    </showDamageFromShot>
+    <showRammingEffect>
+    </showRammingEffect>
+    <showShooting>
+    </showShooting>
+    <size>
+    </size>
+    <smartDestroy>
+    </smartDestroy>
+    <speeds>
+    </speeds>
+    <state>
+    </state>
+    <status>
+    </status>
+    <stopTrackingWithGun>
+    </stopTrackingWithGun>
+    <teleportTo>
+    </teleportTo>
+    <tkillRating>
+    </tkillRating>
+    <trackPointWithGun>
+    </trackPointWithGun>
+    <trackVehicleWithGun>
+    </trackVehicleWithGun>
+    <typeDescriptor>
+    </typeDescriptor>
+    <useHorn>
+    </useHorn>
+    <yaw>
+    </yaw>
+  </BaseMethods>
+
+</root>

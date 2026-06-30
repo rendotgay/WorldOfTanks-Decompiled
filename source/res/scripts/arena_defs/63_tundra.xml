@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<root>
+    <name>#arenas:63_tundra/name</name>
+    <description>#arenas:63_tundra/description</description>
+    <geometry>spaces/63_tundra</geometry>
+    <roundLength>900</roundLength>
+    <boundingBox>
+        <bottomLeft>-400.0 -400.0</bottomLeft>
+        <upperRight>400.0 400.0</upperRight>
+    </boundingBox>
+    <minimap>spaces/63_tundra/mmap.dds</minimap>
+    <vehicleCamouflageKind>summer</vehicleCamouflageKind>
+    <umbraEnabled>1</umbraEnabled>
+    <loadingMusic>/music/intro/euro_village</loadingMusic>
+    <water>
+        <texScale>0</texScale>
+        <freqX>0</freqX>
+        <freqZ>0</freqZ>
+    </water>
+    <gameplayTypes>
+        <ctf>
+            <teamBasePositions>
+                <team1>
+                    <position1>85.43147277832031 -167.1521453857422</position1>
+                </team1>
+                <team2>
+                    <position1>-72.20256805419922 141.25619506835938</position1>
+                </team2>
+            </teamBasePositions>
+        </ctf>
+        <nations>
+            <teamBasePositions>
+                <team1>
+                    <position1>85.43147277832031 -167.1521453857422</position1>
+                </team1>
+                <team2>
+                    <position1>-72.20256805419922 141.25619506835938</position1>
+                </team2>
+            </teamBasePositions>
+        </nations>
+    </gameplayTypes>
+</root>
